@@ -1,8 +1,25 @@
 # Car Flipper: Lotsheet
 
-> Lotsheet is the back office for car flippers and small used-car lots on iPhone and iPad: VIN scan, every cost and receipt, profit per car, title tracking, bill of sale, FTC Buyers Guide and your state's sales limit.
+> Lotsheet is an iPhone and iPad app for car flippers and small used-car dealers: scan a VIN (even with no signal), log the purchase, fees and every reconditioning cost with receipts, track the title, and see the profit on each car. It makes a bill of sale and the FTC Buyers Guide and counts your sales against your state's private-sale limit. No account; free for 3 cars in stock.
 
-- [State private-sale limits](https://coderalert0.github.io/lotsheet-site/state-private-sale-limits.html)
-- [Support](https://coderalert0.github.io/lotsheet-site/support.html)
-- [Privacy](https://coderalert0.github.io/lotsheet-site/privacy.html)
-- [Terms](https://coderalert0.github.io/lotsheet-site/terms.html)
+## Pages
+
+- [Lotsheet: Car Flipper and Small Dealer App for iPhone and iPad](https://coderalert0.github.io/lotsheet-site/)
+- [Lotsheet Pricing: Free for 3 Cars, Pro $12.99/Month or $99.99/Year](https://coderalert0.github.io/lotsheet-site/pricing.html)
+- [Lotsheet FAQ: Accounts, VIN Scanning, Pricing, Documents, State Limits](https://coderalert0.github.io/lotsheet-site/faq.html)
+- [Lotsheet Terms of Service](https://coderalert0.github.io/lotsheet-site/terms.html)
+- [Lotsheet Privacy Policy](https://coderalert0.github.io/lotsheet-site/privacy.html)
+- [Lotsheet Support](https://coderalert0.github.io/lotsheet-site/support.html)
+- [How Many Cars Can You Sell Without a Dealer License? Every State, Sourced](https://coderalert0.github.io/lotsheet-site/state-private-sale-limits.html)
+- [Car Flip Profit Calculator: Cost Basis, Holding Cost, Break-Even, ROI](https://coderalert0.github.io/lotsheet-site/car-flip-profit-calculator.html)
+- [How to Track Reconditioning Costs on a Flipped Car (Step by Step)](https://coderalert0.github.io/lotsheet-site/how-to-track-reconditioning-costs.html)
+- [Bill of Sale and FTC Buyers Guide for Used Car Sales, Explained](https://coderalert0.github.io/lotsheet-site/bill-of-sale-and-ftc-buyers-guide.html)
+- [How the VIN Check Digit Works (49 CFR 565), With an Example](https://coderalert0.github.io/lotsheet-site/vin-check-digit.html)
+- [Car Flipping Apps Compared: Lotsheet, Car Dealer Tracker, Deelary, LotMargin, Flipodo](https://coderalert0.github.io/lotsheet-site/car-flipping-apps-compared.html)
+- [Guides for Car Flippers and Small Used-Car Dealers](https://coderalert0.github.io/lotsheet-site/guides.html)
+
+## State pages
+
+- [Every state's dealer-license sales limit](https://coderalert0.github.io/lotsheet-site/state-private-sale-limits.html) (one page per state under https://coderalert0.github.io/lotsheet-site/states/)
+
+Contact: laddothis@gmail.com

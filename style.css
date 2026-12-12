@@ -22,3 +22,11 @@ footer { color: var(--muted); font-size: 15px; border-top: 1px solid var(--card)
 .fine { font-size: 13px; }
 .button, .soon { display: inline-block; padding: 10px 18px; border-radius: 10px; background: var(--accent); color: #fff; text-decoration: none; font-weight: 600; }
 .soon { background: var(--card); color: var(--text); }
+.crumbs { font-size: 14px; color: var(--muted); margin-bottom: 8px; }
+.answer { background: var(--card); padding: 14px 16px; border-radius: 10px; }
+.features li { margin: 10px 0; }
+.calc { display: grid; gap: 10px; max-width: 520px; }
+.calc label { display: grid; gap: 4px; font-size: 15px; }
+.calc input { font: inherit; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--muted); background: var(--bg); color: var(--text); }
+nav a { white-space: nowrap; }
+@media (max-width: 640px) { header { flex-direction: column; align-items: flex-start; gap: 8px; } nav a { margin: 0 14px 0 0; } }

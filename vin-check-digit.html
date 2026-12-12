@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How the VIN Check Digit Works (49 CFR 565), With an Example</title>
+<meta name="description" content="Check a VIN&#x27;s 9th-position check digit by hand: the letter values, position weights and mod-11 rule from 49 CFR 565.15, with a worked example and model-year codes.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://coderalert0.github.io/lotsheet-site/vin-check-digit.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Lotsheet">
+<meta property="og:title" content="How the VIN Check Digit Works (49 CFR 565), With an Example">
+<meta property="og:description" content="Check a VIN&#x27;s 9th-position check digit by hand: the letter values, position weights and mod-11 rule from 49 CFR 565.15, with a worked example and model-year codes.">
+<meta property="og:url" content="https://coderalert0.github.io/lotsheet-site/vin-check-digit.html">
+<meta property="og:image" content="https://coderalert0.github.io/lotsheet-site/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Lotsheet app icon: a ledger sheet and a car">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How the VIN Check Digit Works (49 CFR 565), With an Example">
+<meta name="twitter:description" content="Check a VIN&#x27;s 9th-position check digit by hand: the letter values, position weights and mod-11 rule from 49 CFR 565.15, with a worked example and model-year codes.">
+<meta name="twitter:image" content="https://coderalert0.github.io/lotsheet-site/img/og.png">
+<link rel="icon" href="favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "Check a VIN's check digit", "description": "The 49 CFR 565.15 check-digit calculation.", "step": [{"@type": "HowToStep", "position": 1, "name": "Convert letters to numbers", "text": "Use the transliteration table in 49 CFR 565.15."}, {"@type": "HowToStep", "position": 2, "name": "Weight each position", "text": "Multiply by 8,7,6,5,4,3,2,10,0,9,8,7,6,5,4,3,2."}, {"@type": "HowToStep", "position": 3, "name": "Divide the sum by 11", "text": "The remainder is the check digit; 10 is written X."}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How the VIN check digit works", "datePublished": "2026-12-12", "dateModified": "2026-12-12", "author": {"@type": "Organization", "name": "Lotsheet"}, "publisher": {"@type": "Organization", "name": "Lotsheet"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://coderalert0.github.io/lotsheet-site/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://coderalert0.github.io/lotsheet-site/guides.html"}, {"@type": "ListItem", "position": 3, "name": "VIN check digit", "item": "https://coderalert0.github.io/lotsheet-site/vin-check-digit.html"}]}</script>
+</head>
+<body>
+<header><a class="brand" href="index.html"><img src="icon.png" alt="Lotsheet icon" width="36" height="36">Lotsheet</a>
+<nav><a href="pricing.html">Pricing</a><a href="state-private-sale-limits.html">State limits</a><a href="guides.html">Guides</a><a href="support.html">Support</a></nav></header>
+<main><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> › <a href="guides.html">Guides</a> › <span>VIN check digit</span></nav>
+<h1>How the VIN check digit works</h1>
+<p>The ninth character of a 17-character VIN is a check digit. It lets an app (or you) catch a mistyped or misread VIN
+before it goes on a bill of sale. The rule is in <a href="https://www.ecfr.gov/current/title-49/subtitle-B/chapter-V/part-565">49 CFR Part 565</a>, §565.15.</p>
+<ol>
+<li><b>Turn letters into numbers:</b> A=1 B=2 C=3 D=4 E=5 F=6 G=7 H=8, J=1 K=2 L=3 M=4 N=5 P=7 R=9, S=2 T=3 U=4 V=5 W=6 X=7 Y=8 Z=9. Digits keep their value. I, O and Q are never used.</li>
+<li><b>Multiply each position by its weight:</b> 8, 7, 6, 5, 4, 3, 2, 10, 0, 9, 8, 7, 6, 5, 4, 3, 2 (the check digit's own position weighs 0).</li>
+<li><b>Add the products and divide by 11.</b> The remainder is the check digit; a remainder of 10 is written X.</li>
+</ol>
+<h2>Example: 1HGCM82633A004352</h2>
+<p>Values 1,8,7,3,4,8,2,6,(3),3,1,0,0,4,3,5,2 times the weights give 8+56+42+15+16+24+4+60+0+27+8+0+0+20+12+15+4 = 311.
+311 ÷ 11 = 28 remainder 3, and the ninth character is 3: the VIN checks out. NHTSA's decoder agrees ("Check Digit (9th position) is correct").</p>
+<h2>The model year is in position 10</h2>
+<p>Letters A to Y (skipping I, O, Q, U, Z) and digits 1 to 9 code the year. For cars and light trucks, a letter in
+position 7 means the 2010–2039 cycle and a digit means 1980–2009 (§565.15, note to Table VI): "3" with a digit in
+position 7 is 2003; "D" with a letter is 2013.</p>
+<h2>Many imports don't use it</h2>
+<p>The check digit is required for vehicles built for the North American market. If it doesn't match on an imported car,
+look again at the VIN rather than assuming it's wrong. Lotsheet checks the digit as you type or scan, decodes the year
+and maker offline, and asks <a href="https://vpic.nhtsa.dot.gov/api/">NHTSA's free vPIC decoder</a> for the rest when you're online.</p>
+</main>
+<footer>
+<p><span class="soon">Coming soon to the App Store</span></p>
+<p><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a> · <a href="support.html">Support</a> · <a href="mailto:laddothis@gmail.com?subject=Lotsheet">laddothis@gmail.com</a></p>
+<p class="fine">Lotsheet is a record-keeping tool, not legal or tax advice. Not affiliated with the FTC, NHTSA, any state DMV or any company named on this site. Facts checked December 12, 2026.</p>
+</footer>
+</body>
+</html>

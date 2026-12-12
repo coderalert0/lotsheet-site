@@ -1,0 +1,1647 @@
+# Car Flipper: Lotsheet
+
+Lotsheet is an iPhone and iPad app for car flippers and small used-car dealers: scan a VIN (even with no signal), log the purchase, fees and every reconditioning cost with receipts, track the title, and see the profit on each car. It makes a bill of sale and the FTC Buyers Guide and counts your sales against your state's private-sale limit. No account; free for 3 cars in stock.
+
+# Lotsheet: Car Flipper and Small Dealer App for iPhone and iPad
+URL: https://coderalert0.github.io/lotsheet-site/
+
+## Know what every car really made 
+
+Lotsheet is an iPhone and iPad app for car flippers and small used-car dealers: scan a VIN (even with no signal), log the purchase, fees and every reconditioning cost with receipts, track the title, and see the profit on each car. It makes a bill of sale and the FTC Buyers Guide and counts your sales against your state's private-sale limit. No account; free for 3 cars in stock. 
+
+## Built from what dealers complain about 
+
+We read 1,844 App Store reviews of 36 dealer, inventory, VIN and bill-of-sale apps (December 2026). The most common
+complaints in the 672 one-to-three-star reviews were crashes (100), forced log-outs and daily re-logins (50), photo
+uploads that take hours or fail (50), VIN scanners that freeze (35) and records that disappear (25). Lotsheet is built
+so none of those can happen to you. 
+
+- No account, no lost records. Every change saves on your device instantly. A daily snapshot keeps the last 14 days, and a backup file goes wherever you like. Deleted cars wait 30 days in Recently Deleted. 
+- VIN in seconds, even at the auction. Scan the door-jamb barcode or the windshield plate. Lotsheet checks the VIN's check digit, decodes the model year and maker offline, and asks NHTSA for the model, trim and engine when you're online. 
+- Every dollar on the car. Purchase price; auction, title, transport and registration fees; reconditioning by category and vendor with receipt photos read on the device; holding cost per day; break-even and profit. 
+- Your state's limit, counted. Pick your state and Lotsheet counts your retail sales against its private-sale rule (rolling 12 months, calendar year or fiscal year), warns one sale before the limit, and cites the statute. 
+- Paperwork on the phone. A bill of sale both of you sign with a finger, and the FTC Used Car Rule's Buyers Guide in the Rule's exact wording. Print, email or save to Files. 
+- Photos that stay put. System camera with a grid and keep-shooting, library multi-select, drag to reorder, make the cover, share or save. Photos are stored at once, with no upload wait. 
+- Title tracking. Waiting for title, in hand, sent to buyer, lien; brand (clean, salvage, rebuilt, flood). The lot shows how many cars are waiting for a title. 
+- Reports and taxes (Pro). Profit by month, average days to sell, capital tied up, spending by vendor, and a tax-year summary PDF for your preparer. CSV export is free. 
+
+## Pricing 
+
+ Free: up to 3 cars in stock at once, unlimited sold history, VIN decode, costs, photos, profit, documents, the state counter, CSV export and backups. 
+
+ Lotsheet Pro: $12.99 a month or $99.99 a year (US), each with a 1-week free trial: unlimited cars, iCloud sync between iPhone and iPad, reports and a tax-year summary, spreadsheet import. Pricing details . 
+
+## Guides 
+
+- How many cars can you sell without a dealer license? (every state, sourced) 
+
+- Car flip profit calculator 
+
+- How to track reconditioning costs 
+
+- Bill of sale and the FTC Buyers Guide, explained 
+
+- How the VIN check digit works 
+
+- Car flipping and dealer apps compared 
+
+## Questions 
+
+## What is Lotsheet? 
+Lotsheet is an iPhone and iPad app for people who buy used cars, recondition them and resell them. It keeps each car's VIN, purchase price, fees, reconditioning expenses with receipt photos, photos, title status and buyer, and shows the profit per car, per month and per year. 
+
+## Do I need an account? 
+No. Lotsheet has no account and no server. Your records are saved on your device as you go, with a daily snapshot of the last 14 days and a backup file you can keep anywhere. Lotsheet Pro syncs your iPhone and iPad through your own iCloud. 
+
+## Does the VIN scanner work without a signal? 
+Yes. Lotsheet reads the door-jamb barcode or the windshield plate with Apple's Live Text scanner, checks the VIN's check digit and decodes the model year and maker on the device. When you're online, NHTSA's free decoder fills in the model, trim and engine. 
+
+## How much does Lotsheet cost? 
+Lotsheet is free for up to 3 cars in stock at once, with unlimited sold history, documents, CSV export and backups. Lotsheet Pro is $12.99 a month or $99.99 a year in the US, each with a 1-week free trial, and adds unlimited cars, iCloud sync, reports and spreadsheet import. 
+
+## What happens to my data if I stop paying? 
+Nothing is locked. Every car, expense, photo and document stays viewable, editable and exportable on the free plan; only adding a fourth car in stock, iCloud sync, reports and import wait for Pro. 
+ All questions
+
+# Lotsheet Pricing: Free for 3 Cars, Pro $12.99/Month or $99.99/Year
+URL: https://coderalert0.github.io/lotsheet-site/pricing.html
+
+## Lotsheet pricing 
+
+Prices in the US App Store; other countries see Apple's local prices before buying. Checked December 12, 2026. 
+
+ Plan Price What it includes 
+
+ Free $0 Up to 3 cars in stock at once; unlimited sold history; VIN scan and decode; purchase, fees, expenses and receipts; photos; profit per car; title tracking; bill of sale and FTC Buyers Guide; state sales counter; CSV export; backup files and daily snapshots 
+
+ Lotsheet Pro Monthly $12.99 a month Everything free, plus unlimited cars in stock, iCloud sync between iPhone and iPad, reports and tax-year summary, spreadsheet (CSV) import. 1-week free trial. 
+
+ Lotsheet Pro Yearly $99.99 a year The same as monthly, about $8.33 a month. 1-week free trial. 
+
+## No data held hostage 
+
+If Pro ends, every car, expense, photo and document stays viewable, editable and exportable. Only adding a fourth car in stock, iCloud sync, reports and import wait until you subscribe again. 
+
+## How subscriptions work 
+
+Subscriptions are billed by Apple and renew automatically unless cancelled at least 24 hours before the period ends (Settings › your name › Subscriptions). The paywall shows the date a trial would end before you start it. See the Terms of Service . 
+
+## Compared with other apps 
+
+For reference, Car Dealer Tracker lists Pro at $24.49 a month or $189 a year, and dealer-management suites cost small lots $129 to $199 a month (Frazer). See the comparison .
+
+# Lotsheet FAQ: Accounts, VIN Scanning, Pricing, Documents, State Limits
+URL: https://coderalert0.github.io/lotsheet-site/faq.html
+
+## Lotsheet questions 
+
+## What is Lotsheet? 
+Lotsheet is an iPhone and iPad app for people who buy used cars, recondition them and resell them. It keeps each car's VIN, purchase price, fees, reconditioning expenses with receipt photos, photos, title status and buyer, and shows the profit per car, per month and per year. 
+
+## Do I need an account? 
+No. Lotsheet has no account and no server. Your records are saved on your device as you go, with a daily snapshot of the last 14 days and a backup file you can keep anywhere. Lotsheet Pro syncs your iPhone and iPad through your own iCloud. 
+
+## Does the VIN scanner work without a signal? 
+Yes. Lotsheet reads the door-jamb barcode or the windshield plate with Apple's Live Text scanner, checks the VIN's check digit and decodes the model year and maker on the device. When you're online, NHTSA's free decoder fills in the model, trim and engine. 
+
+## How much does Lotsheet cost? 
+Lotsheet is free for up to 3 cars in stock at once, with unlimited sold history, documents, CSV export and backups. Lotsheet Pro is $12.99 a month or $99.99 a year in the US, each with a 1-week free trial, and adds unlimited cars, iCloud sync, reports and spreadsheet import. 
+
+## What happens to my data if I stop paying? 
+Nothing is locked. Every car, expense, photo and document stays viewable, editable and exportable on the free plan; only adding a fourth car in stock, iCloud sync, reports and import wait for Pro. 
+
+## Can Lotsheet make a bill of sale and the FTC Buyers Guide? 
+Yes. The bill of sale has both parties' finger signatures, any number of price lines, the odometer reading with its federal certification and an optional as-is clause. The Buyers Guide uses the wording of the FTC Used Car Rule (16 CFR Part 455), front and back, ready to print. 
+
+## How many cars can I sell without a dealer license? 
+It depends on your state: for example 2 in any 12 months in Florida, 4 a calendar year in Texas, and 5 a calendar year in New York. Lotsheet counts your sales against your state's rule, with the statute cited. See the state guide for every state. 
+
+## Does Lotsheet work on iPad? 
+Yes. On iPad the lot sits beside the selected car, and every screen works in landscape.
+
+# Lotsheet Terms of Service
+URL: https://coderalert0.github.io/lotsheet-site/terms.html
+
+## Terms of Use 
+
+ Effective December 12, 2026. 
+
+These terms cover your use of the Lotsheet app and Lotsheet Pro. Apple's Licensed Application End User License Agreement (the standard EULA) governs your license to the app and is part of these terms. If they conflict, Apple's agreement wins for the license and these terms win for the subjects below. 
+
+## What's free 
+
+Up to 3 cars in stock at once, with unlimited sold history; VIN scanning and decoding; purchase price, fees, expenses, receipts and photos for each car; profit per car; title tracking; bills of sale and FTC Buyers Guides; the state private-sale counter; CSV export, backup files and automatic local backups. No account is needed. Records you've entered are never locked behind a purchase: with or without Lotsheet Pro, you can see, edit and export every one. 
+
+## Lotsheet Pro subscriptions 
+
+- What Pro adds: unlimited cars in stock, iCloud sync between your iPhone and iPad, reports (profit by month, days to sell, capital tied up, spending by vendor, a tax-year summary) and importing a spreadsheet. 
+
+- Plans: Lotsheet Pro Monthly, an auto-renewing subscription billed each month ($12.99 in the US), and Lotsheet Pro Yearly, an auto-renewing subscription billed each year ($99.99 in the US). Prices in other countries are shown in the App Store before you buy. 
+
+- Free trial: each plan can start with a 1-week free trial for new subscribers (one trial per Apple Account). The app shows the date the trial ends before you start it. If you don't cancel at least 24 hours before the trial ends, the plan's price is charged when the trial ends and the subscription renews after that. 
+
+- Payment: payment is charged to your Apple Account when you confirm the purchase, or when a free trial ends. 
+
+- Auto-renewal: a subscription renews automatically for the same length and price unless it's cancelled at least 24 hours before the end of the current period. Your Apple Account is charged for the renewal within the 24 hours before the current period ends. 
+
+- Managing and cancelling: in your device's Settings › your name › Subscriptions, or Lotsheet's Settings › Manage subscription. Cancelling stops the next renewal; Pro stays on until the end of the period you've paid for. 
+
+- Refunds: purchases are handled by Apple, and refunds are Apple's decision under its policies. Request one at reportaproblem.apple.com . 
+
+## If Pro ends 
+
+You keep every car, expense, photo and document, and you can still view, edit and export them all. Only adding a fourth car in stock, iCloud sync, reports and import wait until you subscribe again. 
+
+## Lotsheet is a record-keeping tool, not legal or tax advice 
+
+Lotsheet records what you enter and counts it. The state private-sale rules, the FTC Used Car Rule and the odometer rules shown in the app are summaries of the cited laws, checked on the date shown, and laws change; whether a rule applies to you depends on your circumstances. The Buyers Guide uses the wording of 16 CFR Part 455, and the bill of sale is a general form; you are responsible for using the documents your state requires and for filling them in correctly. VIN decoding comes from NHTSA's public decoder and from tables built from it, and can be incomplete or wrong. Nothing in Lotsheet or on this website is legal, tax or financial advice: ask your state's DMV, an attorney or a tax professional. 
+
+## Your data 
+
+Your records are stored on your device and in its backups, and in your own iCloud if you turn on iCloud sync (see the Privacy Policy ). You're responsible for keeping the backups and exports you need for your records. We can't recover records from a lost or erased device that has no backup. 
+
+## Limitation of liability 
+
+To the fullest extent the law allows, Lotsheet and its developer are not liable for any loss, damage, cost, fine, tax, penalty or interest arising from the use of, reliance on, or inability to use the app, its records or its documents, including indirect, incidental or consequential damages. Where liability can't be excluded, it is limited to the amount you paid for Lotsheet in the twelve months before the claim. Some places don't allow these limits, so they may not all apply to you; nothing here takes away rights you have under consumer law. 
+
+## Trademarks 
+
+Lotsheet isn't affiliated with the FTC, NHTSA, any state DMV, or any dealer software or marketplace named on this site. Apple, iPhone, iPad, iCloud and App Store are trademarks of Apple Inc. 
+
+## Changes and contact 
+
+We may update these terms; the date above shows the latest version, and continuing to use Lotsheet means accepting it. Questions: laddothis@gmail.com .
+
+# Lotsheet Privacy Policy
+URL: https://coderalert0.github.io/lotsheet-site/privacy.html
+
+## Privacy Policy 
+
+ Effective December 12, 2026. 
+
+Lotsheet is a back office for people who buy, recondition and resell used cars. It's built so your records stay yours: there's no account, no Lotsheet server, no analytics and no advertising, and the app contains no third-party code. Nothing about you or your cars is sent to us. 
+
+## What stays on your device 
+
+- Your cars: VINs and vehicle details, purchase prices, fees, expenses and vendors, asking and sale prices, title details, comparable listings, notes, and the names, phone numbers, emails and addresses of the buyers and sellers you enter. 
+
+- Photos and receipts: pictures you take or choose for a car or an expense. 
+
+- Documents: the bills of sale (with signatures) and Buyers Guides you make. 
+
+- Settings: your business name and contact details, your state, and your preferences. 
+
+These are stored in Lotsheet's files on your device, with a daily snapshot of the last 14 days, and are included in your device's own iCloud or computer backup. Deleting Lotsheet deletes them from the device. 
+
+## VIN decoding 
+
+When you decode a VIN while online, Lotsheet sends only that VIN to the U.S. National Highway Traffic Safety Administration's public decoder (vpic.nhtsa.dot.gov), which returns the year, make, model and specifications. Nothing else is sent, and the request isn't linked to you. Offline, the VIN is decoded on the device. 
+
+## Camera, photos and receipts 
+
+The camera is used to scan VINs and to take photos of cars and receipts. Scanning and reading receipts (Apple's VisionKit and Vision) happen on the device. Photos are saved in Lotsheet's own files; Lotsheet saves a photo to your Photos library only when you choose Save Image. 
+
+## iCloud sync 
+
+iCloud sync is part of Lotsheet Pro and is off until you turn it on (Settings › iCloud). When it's on, your records, photos and documents are stored in your own private iCloud database (Apple's CloudKit), so your other iPhones and iPads signed in to the same Apple Account get them. Only your Apple Account can read that database; we can't. Turning sync off stops it. 
+
+## Files you share 
+
+When you export CSV files, make a backup file, or share a document, photo or listing, you choose where it goes (Mail, Messages, AirDrop, Files, a printer). Lotsheet only creates the file. Email support opens your own mail app with a message that includes the app version, device model, iOS version and plan, which you can read before sending. 
+
+## Purchases 
+
+Lotsheet Pro is sold and billed by Apple. Lotsheet learns only whether you have Pro, never your name or payment details. 
+
+## What is not collected 
+
+No account, no identifiers, no analytics, no advertising, no tracking, and no data sold or shared with anyone. Lotsheet's privacy manifest declares that it collects no data and doesn't track you. 
+
+## Children 
+
+Lotsheet is a business tool and isn't directed to children. It collects no personal information from anyone. 
+
+## Changes and contact 
+
+If this policy changes, the new version will be posted here with a new date. Questions: laddothis@gmail.com .
+
+# Lotsheet Support
+URL: https://coderalert0.github.io/lotsheet-site/support.html
+
+## Support 
+
+Email laddothis@gmail.com . A person answers, usually within one business day. In the app, Settings › Email support fills in your app version, device and plan. 
+
+## Common questions 
+
+## Do I need an account? 
+
+No. Lotsheet keeps your records on your device. With Lotsheet Pro, iCloud sync uses your own Apple Account. 
+
+## How do I move to a new phone? 
+
+Turn on iCloud sync (Pro), or make a backup file in Settings › Your data and open it on the new device. Your device's own iCloud backup also includes Lotsheet. 
+
+## The VIN scanner won't open. 
+
+The live scanner needs a camera and an A12 chip or later. You can always type or paste the VIN; Lotsheet checks it as you type. 
+
+## Where's a car I deleted? 
+
+Settings › Your data › Recently Deleted keeps it for 30 days. 
+
+## Is the state limit legal advice? 
+
+No. It's a counter based on the cited rule for your state, checked on the date shown in the state guide . Check with your state's DMV.
+
+# How Many Cars Can You Sell in Alabama Without a Dealer License?
+URL: https://coderalert0.github.io/lotsheet-site/states/alabama.html
+
+## How Many Cars Can You Sell in Alabama Without a Dealer License? 
+ We haven't verified Alabama's number yet. We only publish a number after reading it
+in the state's statute or an official agency page. Until then, check with Alabama's motor vehicle agency before you sell
+several cars in a year. 
+
+## How Lotsheet helps 
+
+Pick Alabama in Lotsheet and it counts your retail sales in the rule's window, warns one sale before the limit
+and shows the citation. Wholesale sales to a licensed dealer can be left out of the count. You can set your own number. 
+
+## Federal rules that apply in Alabama too 
+
+- The FTC Used Car Rule ( 16 CFR Part 455 ) treats anyone who has sold five or more used vehicles in the previous 12 months as a dealer, who must put a Buyers Guide on each used car offered to consumers. See the Buyers Guide explained . 
+
+- Federal odometer disclosure goes on the title at transfer ( 49 CFR Part 580 ). 
+
+ All states
+
+# How Many Cars Can You Sell in Alaska Without a Dealer License?
+URL: https://coderalert0.github.io/lotsheet-site/states/alaska.html
+
+## How Many Cars Can You Sell in Alaska Without a Dealer License? 
+ We haven't verified Alaska's number yet. We only publish a number after reading it
+in the state's statute or an official agency page. Until then, check with Alaska's motor vehicle agency before you sell
+several cars in a year. 
+
+## How Lotsheet helps 
+
+Pick Alaska in Lotsheet and it counts your retail sales in the rule's window, warns one sale before the limit
+and shows the citation. Wholesale sales to a licensed dealer can be left out of the count. You can set your own number. 
+
+## Federal rules that apply in Alaska too 
+
+- The FTC Used Car Rule ( 16 CFR Part 455 ) treats anyone who has sold five or more used vehicles in the previous 12 months as a dealer, who must put a Buyers Guide on each used car offered to consumers. See the Buyers Guide explained . 
+
+- Federal odometer disclosure goes on the title at transfer ( 49 CFR Part 580 ). 
+
+ All states
+
+# How Many Cars Can You Sell in Arizona Without a Dealer License? (Sourced)
+URL: https://coderalert0.github.io/lotsheet-site/states/arizona.html
+
+## How Many Cars Can You Sell in Arizona Without a Dealer License? 
+ Short answer: 6 in any 12 months. Selling 7 or more used vehicles in a continuous 12-month period makes you a used motor vehicle dealer. 
+
+Source: A.R.S. § 28-4301 , read on December 12, 2026. Laws change and many rules also require the vehicles to be titled in your name or
+bought for personal use, so read the cited rule and check with the state if you're close to the number. 
+
+## How Lotsheet helps 
+
+Pick Arizona in Lotsheet and it counts your retail sales in the rule's window, warns one sale before the limit
+and shows the citation. Wholesale sales to a licensed dealer can be left out of the count. 
+
+## Federal rules that apply in Arizona too 
+
+- The FTC Used Car Rule ( 16 CFR Part 455 ) treats anyone who has sold five or more used vehicles in the previous 12 months as a dealer, who must put a Buyers Guide on each used car offered to consumers. See the Buyers Guide explained . 
+
+- Federal odometer disclosure goes on the title at transfer ( 49 CFR Part 580 ). 
+
+ All states
+
+# How Many Cars Can You Sell in Arkansas Without a Dealer License?
+URL: https://coderalert0.github.io/lotsheet-site/states/arkansas.html
+
+## How Many Cars Can You Sell in Arkansas Without a Dealer License? 
+ We haven't verified Arkansas's number yet. We only publish a number after reading it
+in the state's statute or an official agency page. Until then, check with Arkansas's motor vehicle agency before you sell
+several cars in a year. 
+
+## How Lotsheet helps 
+
+Pick Arkansas in Lotsheet and it counts your retail sales in the rule's window, warns one sale before the limit
+and shows the citation. Wholesale sales to a licensed dealer can be left out of the count. You can set your own number. 
+
+## Federal rules that apply in Arkansas too 
+
+- The FTC Used Car Rule ( 16 CFR Part 455 ) treats anyone who has sold five or more used vehicles in the previous 12 months as a dealer, who must put a Buyers Guide on each used car offered to consumers. See the Buyers Guide explained . 
+
+- Federal odometer disclosure goes on the title at transfer ( 49 CFR Part 580 ). 
+
+ All states
+
+# How Many Cars Can You Sell in California Without a Dealer License? (Sourced)
+URL: https://coderalert0.github.io/lotsheet-site/states/california.html
+
+## How Many Cars Can You Sell in California Without a Dealer License? 
+ Short answer: California sets no fixed number. No number in the law: you may sell vehicles you bought and used as personal vehicles. Buying cars to resell needs a dealer license. 
+
+Source: Cal. Veh. Code §§ 285, 286; California DMV registration manual , read on December 12, 2026. 
+
+## How Lotsheet helps 
+
+Pick California in Lotsheet and it counts your retail sales in the rule's window, warns one sale before the limit
+and shows the citation. Wholesale sales to a licensed dealer can be left out of the count. You can set your own number. 
+
+## Federal rules that apply in California too 
+
+- The FTC Used Car Rule ( 16 CFR Part 455 ) treats anyone who has sold five or more used vehicles in the previous 12 months as a dealer, who must put a Buyers Guide on each used car offered to consumers. See the Buyers Guide explained . 
+
+- Federal odometer disclosure goes on the title at transfer ( 49 CFR Part 580 ). 
+
+ All states
+
+# How Many Cars Can You Sell in Colorado Without a Dealer License? (Sourced)
+URL: https://coderalert0.github.io/lotsheet-site/states/colorado.html
+
+## How Many Cars Can You Sell in Colorado Without a Dealer License? 
+ Short answer: 2 in a calendar year. Selling 3 or more used vehicles in one calendar year is prima facie evidence of being in the business. 
+
+Source: C.R.S. § 44-20-102 , read on December 12, 2026. Laws change and many rules also require the vehicles to be titled in your name or
+bought for personal use, so read the cited rule and check with the state if you're close to the number. 
+
+## How Lotsheet helps 
+
+Pick Colorado in Lotsheet and it counts your retail sales in the rule's window, warns one sale before the limit
+and shows the citation. Wholesale sales to a licensed dealer can be left out of the count. 
+
+## Federal rules that apply in Colorado too 
+
+- The FTC Used Car Rule ( 16 CFR Part 455 ) treats anyone who has sold five or more used vehicles in the previous 12 months as a dealer, who must put a Buyers Guide on each used car offered to consumers. See the Buyers Guide explained . 
+
+- Federal odometer disclosure goes on the title at transfer ( 49 CFR Part 580 ). 
+
+ All states
+
+# How Many Cars Can You Sell in Connecticut Without a Dealer License?
+URL: https://coderalert0.github.io/lotsheet-site/states/connecticut.html
+
+## How Many Cars Can You Sell in Connecticut Without a Dealer License? 
+ We haven't verified Connecticut's number yet. We only publish a number after reading it
+in the state's statute or an official agency page. Until then, check with Connecticut's motor vehicle agency before you sell
+several cars in a year. 
+
+## How Lotsheet helps 
+
+Pick Connecticut in Lotsheet and it counts your retail sales in the rule's window, warns one sale before the limit
+and shows the citation. Wholesale sales to a licensed dealer can be left out of the count. You can set your own number. 
+
+## Federal rules that apply in Connecticut too 
+
+- The FTC Used Car Rule ( 16 CFR Part 455 ) treats anyone who has sold five or more used vehicles in the previous 12 months as a dealer, who must put a Buyers Guide on each used car offered to consumers. See the Buyers Guide explained . 
+
+- Federal odometer disclosure goes on the title at transfer ( 49 CFR Part 580 ). 
+
+ All states
+
+# How Many Cars Can You Sell in Delaware Without a Dealer License? (Sourced)
+URL: https://coderalert0.github.io/lotsheet-site/states/delaware.html
+
+## How Many Cars Can You Sell in Delaware Without a Dealer License? 
+ Short answer: 4 in any 12 months. Offering, selling or displaying 5 or more vehicles within a 12-month period makes you a dealer. 
+
+Source: 21 Del. C. § 6301 , read on December 12, 2026. Laws change and many rules also require the vehicles to be titled in your name or
+bought for personal use, so read the cited rule and check with the state if you're close to the number. 
+
+## How Lotsheet helps 
+
+Pick Delaware in Lotsheet and it counts your retail sales in the rule's window, warns one sale before the limit
+and shows the citation. Wholesale sales to a licensed dealer can be left out of the count. 
+
+## Federal rules that apply in Delaware too 
+
+- The FTC Used Car Rule ( 16 CFR Part 455 ) treats anyone who has sold five or more used vehicles in the previous 12 months as a dealer, who must put a Buyers Guide on each used car offered to consumers. See the Buyers Guide explained . 
+
+- Federal odometer disclosure goes on the title at transfer ( 49 CFR Part 580 ). 
+
+ All states
+
+# How Many Cars Can You Sell in District of Columbia Without a Dealer License?
+URL: https://coderalert0.github.io/lotsheet-site/states/district-of-columbia.html
+
+## How Many Cars Can You Sell in District of Columbia Without a Dealer License? 
+ We haven't verified District of Columbia's number yet. We only publish a number after reading it
+in the state's statute or an official agency page. Until then, check with District of Columbia's motor vehicle agency before you sell
+several cars in a year. 
+
+## How Lotsheet helps 
+
+Pick District of Columbia in Lotsheet and it counts your retail sales in the rule's window, warns one sale before the limit
+and shows the citation. Wholesale sales to a licensed dealer can be left out of the count. You can set your own number. 
+
+## Federal rules that apply in District of Columbia too 
+
+- The FTC Used Car Rule ( 16 CFR Part 455 ) treats anyone who has sold five or more used vehicles in the previous 12 months as a dealer, who must put a Buyers Guide on each used car offered to consumers. See the Buyers Guide explained . 
+
+- Federal odometer disclosure goes on the title at transfer ( 49 CFR Part 580 ). 
+
+ All states
+
+# How Many Cars Can You Sell in Florida Without a Dealer License? (Sourced)
+URL: https://coderalert0.github.io/lotsheet-site/states/florida.html
+
+## How Many Cars Can You Sell in Florida Without a Dealer License? 
+ Short answer: 2 in any 12 months. Buying, selling or offering 3 or more vehicles in any 12-month period is prima facie presumed dealing. 
+
+Source: Fla. Stat. § 320.27(1)(c) , read on December 12, 2026. Laws change and many rules also require the vehicles to be titled in your name or
+bought for personal use, so read the cited rule and check with the state if you're close to the number. 
+
+## How Lotsheet helps 
+
+Pick Florida in Lotsheet and it counts your retail sales in the rule's window, warns one sale before the limit
+and shows the citation. Wholesale sales to a licensed dealer can be left out of the count. 
+
+## Federal rules that apply in Florida too 
+
+- The FTC Used Car Rule ( 16 CFR Part 455 ) treats anyone who has sold five or more used vehicles in the previous 12 months as a dealer, who must put a Buyers Guide on each used car offered to consumers. See the Buyers Guide explained . 
+
+- Federal odometer disclosure goes on the title at transfer ( 49 CFR Part 580 ). 
+
+ All states
+
+# How Many Cars Can You Sell in Georgia Without a Dealer License? (Sourced)
+URL: https://coderalert0.github.io/lotsheet-site/states/georgia.html
+
+## How Many Cars Can You Sell in Georgia Without a Dealer License? 
+ Short answer: Georgia sets no fixed number. No number in the law. The Secretary of State says the 'five cars per year' figure is a standard the Department of Revenue uses to flag possible unlicensed dealers, not a legal allowance. 
+
+Source: Georgia Secretary of State, used motor vehicle dealer FAQ , read on December 12, 2026. 
+
+## How Lotsheet helps 
+
+Pick Georgia in Lotsheet and it counts your retail sales in the rule's window, warns one sale before the limit
+and shows the citation. Wholesale sales to a licensed dealer can be left out of the count. You can set your own number. 
+
+## Federal rules that apply in Georgia too 
+
+- The FTC Used Car Rule ( 16 CFR Part 455 ) treats anyone who has sold five or more used vehicles in the previous 12 months as a dealer, who must put a Buyers Guide on each used car offered to consumers. See the Buyers Guide explained . 
+
+- Federal odometer disclosure goes on the title at transfer ( 49 CFR Part 580 ). 
+
+ All states
+
+# How Many Cars Can You Sell in Hawaii Without a Dealer License?
+URL: https://coderalert0.github.io/lotsheet-site/states/hawaii.html
+
+## How Many Cars Can You Sell in Hawaii Without a Dealer License? 
+ We haven't verified Hawaii's number yet. We only publish a number after reading it
+in the state's statute or an official agency page. Until then, check with Hawaii's motor vehicle agency before you sell
+several cars in a year. 
+
+## How Lotsheet helps 
+
+Pick Hawaii in Lotsheet and it counts your retail sales in the rule's window, warns one sale before the limit
+and shows the citation. Wholesale sales to a licensed dealer can be left out of the count. You can set your own number. 
+
+## Federal rules that apply in Hawaii too 
+
+- The FTC Used Car Rule ( 16 CFR Part 455 ) treats anyone who has sold five or more used vehicles in the previous 12 months as a dealer, who must put a Buyers Guide on each used car offered to consumers. See the Buyers Guide explained . 
+
+- Federal odometer disclosure goes on the title at transfer ( 49 CFR Part 580 ). 
+
+ All states
+
+# How Many Cars Can You Sell in Idaho Without a Dealer License?
+URL: https://coderalert0.github.io/lotsheet-site/states/idaho.html
+
+## How Many Cars Can You Sell in Idaho Without a Dealer License? 
+ We haven't verified Idaho's number yet. We only publish a number after reading it
+in the state's statute or an official agency page. Until then, check with Idaho's motor vehicle agency before you sell
+several cars in a year. 
+
+## How Lotsheet helps 
+
+Pick Idaho in Lotsheet and it counts your retail sales in the rule's window, warns one sale before the limit
+and shows the citation. Wholesale sales to a licensed dealer can be left out of the count. You can set your own number. 
+
+## Federal rules that apply in Idaho too 
+
+- The FTC Used Car Rule ( 16 CFR Part 455 ) treats anyone who has sold five or more used vehicles in the previous 12 months as a dealer, who must put a Buyers Guide on each used car offered to consumers. See the Buyers Guide explained . 
+
+- Federal odometer disclosure goes on the title at transfer ( 49 CFR Part 580 ). 
+
+ All states
+
+# How Many Cars Can You Sell in Illinois Without a Dealer License? (Sourced)
+URL: https://coderalert0.github.io/lotsheet-site/states/illinois.html
+
+## How Many Cars Can You Sell in Illinois Without a Dealer License? 
+ Short answer: 4 in a calendar year. Selling or dealing in 5 or more used vehicles during the year requires a dealer license. 
+
+Source: 625 ILCS 5/5-102(a) , read on December 12, 2026. Laws change and many rules also require the vehicles to be titled in your name or
+bought for personal use, so read the cited rule and check with the state if you're close to the number. 
+
+## How Lotsheet helps 
+
+Pick Illinois in Lotsheet and it counts your retail sales in the rule's window, warns one sale before the limit
+and shows the citation. Wholesale sales to a licensed dealer can be left out of the count. 
+
+## Federal rules that apply in Illinois too 
+
+- The FTC Used Car Rule ( 16 CFR Part 455 ) treats anyone who has sold five or more used vehicles in the previous 12 months as a dealer, who must put a Buyers Guide on each used car offered to consumers. See the Buyers Guide explained . 
+
+- Federal odometer disclosure goes on the title at transfer ( 49 CFR Part 580 ). 
+
+ All states
+
+# How Many Cars Can You Sell in Indiana Without a Dealer License? (Sourced)
+URL: https://coderalert0.github.io/lotsheet-site/states/indiana.html
+
+## How Many Cars Can You Sell in Indiana Without a Dealer License? 
+ Short answer: 11 in any 12 months. Selling, offering or advertising at least 12 used vehicles in a 12-month period requires a used dealer license. 
+
+Source: Indiana Secretary of State, Auto Dealer Services (IC 9-32) , read on December 12, 2026. Laws change and many rules also require the vehicles to be titled in your name or
+bought for personal use, so read the cited rule and check with the state if you're close to the number. 
+
+## How Lotsheet helps 
+
+Pick Indiana in Lotsheet and it counts your retail sales in the rule's window, warns one sale before the limit
+and shows the citation. Wholesale sales to a licensed dealer can be left out of the count. 
+
+## Federal rules that apply in Indiana too 
+
+- The FTC Used Car Rule ( 16 CFR Part 455 ) treats anyone who has sold five or more used vehicles in the previous 12 months as a dealer, who must put a Buyers Guide on each used car offered to consumers. See the Buyers Guide explained . 
+
+- Federal odometer disclosure goes on the title at transfer ( 49 CFR Part 580 ). 
+
+ All states
+
+# How Many Cars Can You Sell in Iowa Without a Dealer License? (Sourced)
+URL: https://coderalert0.github.io/lotsheet-site/states/iowa.html
+
+## How Many Cars Can You Sell in Iowa Without a Dealer License? 
+ Short answer: 6 in any 12 months. Selling more than 6 vehicles at retail during a 12-month period may be presumed to be engaging in the business. 
+
+Source: Iowa Code § 322.2 , read on December 12, 2026. Laws change and many rules also require the vehicles to be titled in your name or
+bought for personal use, so read the cited rule and check with the state if you're close to the number. 
+
+## How Lotsheet helps 
+
+Pick Iowa in Lotsheet and it counts your retail sales in the rule's window, warns one sale before the limit
+and shows the citation. Wholesale sales to a licensed dealer can be left out of the count. 
+
+## Federal rules that apply in Iowa too 
+
+- The FTC Used Car Rule ( 16 CFR Part 455 ) treats anyone who has sold five or more used vehicles in the previous 12 months as a dealer, who must put a Buyers Guide on each used car offered to consumers. See the Buyers Guide explained . 
+
+- Federal odometer disclosure goes on the title at transfer ( 49 CFR Part 580 ). 
+
+ All states
+
+# How Many Cars Can You Sell in Kansas Without a Dealer License?
+URL: https://coderalert0.github.io/lotsheet-site/states/kansas.html
+
+## How Many Cars Can You Sell in Kansas Without a Dealer License? 
+ We haven't verified Kansas's number yet. We only publish a number after reading it
+in the state's statute or an official agency page. Until then, check with Kansas's motor vehicle agency before you sell
+several cars in a year. 
+
+## How Lotsheet helps 
+
+Pick Kansas in Lotsheet and it counts your retail sales in the rule's window, warns one sale before the limit
+and shows the citation. Wholesale sales to a licensed dealer can be left out of the count. You can set your own number. 
+
+## Federal rules that apply in Kansas too 
+
+- The FTC Used Car Rule ( 16 CFR Part 455 ) treats anyone who has sold five or more used vehicles in the previous 12 months as a dealer, who must put a Buyers Guide on each used car offered to consumers. See the Buyers Guide explained . 
+
+- Federal odometer disclosure goes on the title at transfer ( 49 CFR Part 580 ). 
+
+ All states
+
+# How Many Cars Can You Sell in Kentucky Without a Dealer License?
+URL: https://coderalert0.github.io/lotsheet-site/states/kentucky.html
+
+## How Many Cars Can You Sell in Kentucky Without a Dealer License? 
+ We haven't verified Kentucky's number yet. We only publish a number after reading it
+in the state's statute or an official agency page. Until then, check with Kentucky's motor vehicle agency before you sell
+several cars in a year. 
+
+## How Lotsheet helps 
+
+Pick Kentucky in Lotsheet and it counts your retail sales in the rule's window, warns one sale before the limit
+and shows the citation. Wholesale sales to a licensed dealer can be left out of the count. You can set your own number. 
+
+## Federal rules that apply in Kentucky too 
+
+- The FTC Used Car Rule ( 16 CFR Part 455 ) treats anyone who has sold five or more used vehicles in the previous 12 months as a dealer, who must put a Buyers Guide on each used car offered to consumers. See the Buyers Guide explained . 
+
+- Federal odometer disclosure goes on the title at transfer ( 49 CFR Part 580 ). 
+
+ All states
+
+# How Many Cars Can You Sell in Louisiana Without a Dealer License?
+URL: https://coderalert0.github.io/lotsheet-site/states/louisiana.html
+
+## How Many Cars Can You Sell in Louisiana Without a Dealer License? 
+ We haven't verified Louisiana's number yet. We only publish a number after reading it
+in the state's statute or an official agency page. Until then, check with Louisiana's motor vehicle agency before you sell
+several cars in a year. 
+
+## How Lotsheet helps 
+
+Pick Louisiana in Lotsheet and it counts your retail sales in the rule's window, warns one sale before the limit
+and shows the citation. Wholesale sales to a licensed dealer can be left out of the count. You can set your own number. 
+
+## Federal rules that apply in Louisiana too 
+
+- The FTC Used Car Rule ( 16 CFR Part 455 ) treats anyone who has sold five or more used vehicles in the previous 12 months as a dealer, who must put a Buyers Guide on each used car offered to consumers. See the Buyers Guide explained . 
+
+- Federal odometer disclosure goes on the title at transfer ( 49 CFR Part 580 ). 
+
+ All states
+
+# How Many Cars Can You Sell in Maine Without a Dealer License?
+URL: https://coderalert0.github.io/lotsheet-site/states/maine.html
+
+## How Many Cars Can You Sell in Maine Without a Dealer License? 
+ We haven't verified Maine's number yet. We only publish a number after reading it
+in the state's statute or an official agency page. Until then, check with Maine's motor vehicle agency before you sell
+several cars in a year. 
+
+## How Lotsheet helps 
+
+Pick Maine in Lotsheet and it counts your retail sales in the rule's window, warns one sale before the limit
+and shows the citation. Wholesale sales to a licensed dealer can be left out of the count. You can set your own number. 
+
+## Federal rules that apply in Maine too 
+
+- The FTC Used Car Rule ( 16 CFR Part 455 ) treats anyone who has sold five or more used vehicles in the previous 12 months as a dealer, who must put a Buyers Guide on each used car offered to consumers. See the Buyers Guide explained . 
+
+- Federal odometer disclosure goes on the title at transfer ( 49 CFR Part 580 ). 
+
+ All states
+
+# How Many Cars Can You Sell in Maryland Without a Dealer License? (Sourced)
+URL: https://coderalert0.github.io/lotsheet-site/states/maryland.html
+
+## How Many Cars Can You Sell in Maryland Without a Dealer License? 
+ Short answer: 2 in any 12 months. Offering to sell 3 or more vehicles during any 12-month period presumes you acquired them for resale (a dealer). 
+
+Source: Md. Code, Transp. § 15-101 , read on December 12, 2026. Laws change and many rules also require the vehicles to be titled in your name or
+bought for personal use, so read the cited rule and check with the state if you're close to the number. 
+
+## How Lotsheet helps 
+
+Pick Maryland in Lotsheet and it counts your retail sales in the rule's window, warns one sale before the limit
+and shows the citation. Wholesale sales to a licensed dealer can be left out of the count. 
+
+## Federal rules that apply in Maryland too 
+
+- The FTC Used Car Rule ( 16 CFR Part 455 ) treats anyone who has sold five or more used vehicles in the previous 12 months as a dealer, who must put a Buyers Guide on each used car offered to consumers. See the Buyers Guide explained . 
+
+- Federal odometer disclosure goes on the title at transfer ( 49 CFR Part 580 ). 
+
+ All states
+
+# How Many Cars Can You Sell in Massachusetts Without a Dealer License?
+URL: https://coderalert0.github.io/lotsheet-site/states/massachusetts.html
+
+## How Many Cars Can You Sell in Massachusetts Without a Dealer License? 
+ We haven't verified Massachusetts's number yet. We only publish a number after reading it
+in the state's statute or an official agency page. Until then, check with Massachusetts's motor vehicle agency before you sell
+several cars in a year. 
+
+## How Lotsheet helps 
+
+Pick Massachusetts in Lotsheet and it counts your retail sales in the rule's window, warns one sale before the limit
+and shows the citation. Wholesale sales to a licensed dealer can be left out of the count. You can set your own number. 
+
+## Federal rules that apply in Massachusetts too 
+
+- The FTC Used Car Rule ( 16 CFR Part 455 ) treats anyone who has sold five or more used vehicles in the previous 12 months as a dealer, who must put a Buyers Guide on each used car offered to consumers. See the Buyers Guide explained . 
+
+- Federal odometer disclosure goes on the title at transfer ( 49 CFR Part 580 ). 
+
+ All states
+
+# How Many Cars Can You Sell in Michigan Without a Dealer License? (Sourced)
+URL: https://coderalert0.github.io/lotsheet-site/states/michigan.html
+
+## How Many Cars Can You Sell in Michigan Without a Dealer License? 
+ Short answer: 4 in any 12 months. Buying and selling 5 or more vehicles in a 12-month period creates a rebuttable presumption that you are a dealer. 
+
+Source: MCL 257.11(2) , read on December 12, 2026. Laws change and many rules also require the vehicles to be titled in your name or
+bought for personal use, so read the cited rule and check with the state if you're close to the number. 
+
+## How Lotsheet helps 
+
+Pick Michigan in Lotsheet and it counts your retail sales in the rule's window, warns one sale before the limit
+and shows the citation. Wholesale sales to a licensed dealer can be left out of the count. 
+
+## Federal rules that apply in Michigan too 
+
+- The FTC Used Car Rule ( 16 CFR Part 455 ) treats anyone who has sold five or more used vehicles in the previous 12 months as a dealer, who must put a Buyers Guide on each used car offered to consumers. See the Buyers Guide explained . 
+
+- Federal odometer disclosure goes on the title at transfer ( 49 CFR Part 580 ). 
+
+ All states
+
+# How Many Cars Can You Sell in Minnesota Without a Dealer License? (Sourced)
+URL: https://coderalert0.github.io/lotsheet-site/states/minnesota.html
+
+## How Many Cars Can You Sell in Minnesota Without a Dealer License? 
+ Short answer: 5 in any 12 months. The dealer license exemption covers the sale of not more than 5 vehicles in a 12-month period. 
+
+Source: Minn. Stat. § 168.27, subd. 8 , read on December 12, 2026. Laws change and many rules also require the vehicles to be titled in your name or
+bought for personal use, so read the cited rule and check with the state if you're close to the number. 
+
+## How Lotsheet helps 
+
+Pick Minnesota in Lotsheet and it counts your retail sales in the rule's window, warns one sale before the limit
+and shows the citation. Wholesale sales to a licensed dealer can be left out of the count. 
+
+## Federal rules that apply in Minnesota too 
+
+- The FTC Used Car Rule ( 16 CFR Part 455 ) treats anyone who has sold five or more used vehicles in the previous 12 months as a dealer, who must put a Buyers Guide on each used car offered to consumers. See the Buyers Guide explained . 
+
+- Federal odometer disclosure goes on the title at transfer ( 49 CFR Part 580 ). 
+
+ All states
+
+# How Many Cars Can You Sell in Mississippi Without a Dealer License?
+URL: https://coderalert0.github.io/lotsheet-site/states/mississippi.html
+
+## How Many Cars Can You Sell in Mississippi Without a Dealer License? 
+ We haven't verified Mississippi's number yet. We only publish a number after reading it
+in the state's statute or an official agency page. Until then, check with Mississippi's motor vehicle agency before you sell
+several cars in a year. 
+
+## How Lotsheet helps 
+
+Pick Mississippi in Lotsheet and it counts your retail sales in the rule's window, warns one sale before the limit
+and shows the citation. Wholesale sales to a licensed dealer can be left out of the count. You can set your own number. 
+
+## Federal rules that apply in Mississippi too 
+
+- The FTC Used Car Rule ( 16 CFR Part 455 ) treats anyone who has sold five or more used vehicles in the previous 12 months as a dealer, who must put a Buyers Guide on each used car offered to consumers. See the Buyers Guide explained . 
+
+- Federal odometer disclosure goes on the title at transfer ( 49 CFR Part 580 ). 
+
+ All states
+
+# How Many Cars Can You Sell in Missouri Without a Dealer License? (Sourced)
+URL: https://coderalert0.github.io/lotsheet-site/states/missouri.html
+
+## How Many Cars Can You Sell in Missouri Without a Dealer License? 
+ Short answer: 5 in a calendar year. Selling or displaying 6 or more vehicles in a calendar year without a license is unlawful (vehicles registered in the seller's name are excepted). 
+
+Source: RSMo § 301.570 , read on December 12, 2026. Laws change and many rules also require the vehicles to be titled in your name or
+bought for personal use, so read the cited rule and check with the state if you're close to the number. 
+
+## How Lotsheet helps 
+
+Pick Missouri in Lotsheet and it counts your retail sales in the rule's window, warns one sale before the limit
+and shows the citation. Wholesale sales to a licensed dealer can be left out of the count. 
+
+## Federal rules that apply in Missouri too 
+
+- The FTC Used Car Rule ( 16 CFR Part 455 ) treats anyone who has sold five or more used vehicles in the previous 12 months as a dealer, who must put a Buyers Guide on each used car offered to consumers. See the Buyers Guide explained . 
+
+- Federal odometer disclosure goes on the title at transfer ( 49 CFR Part 580 ). 
+
+ All states
+
+# How Many Cars Can You Sell in Montana Without a Dealer License?
+URL: https://coderalert0.github.io/lotsheet-site/states/montana.html
+
+## How Many Cars Can You Sell in Montana Without a Dealer License? 
+ We haven't verified Montana's number yet. We only publish a number after reading it
+in the state's statute or an official agency page. Until then, check with Montana's motor vehicle agency before you sell
+several cars in a year. 
+
+## How Lotsheet helps 
+
+Pick Montana in Lotsheet and it counts your retail sales in the rule's window, warns one sale before the limit
+and shows the citation. Wholesale sales to a licensed dealer can be left out of the count. You can set your own number. 
+
+## Federal rules that apply in Montana too 
+
+- The FTC Used Car Rule ( 16 CFR Part 455 ) treats anyone who has sold five or more used vehicles in the previous 12 months as a dealer, who must put a Buyers Guide on each used car offered to consumers. See the Buyers Guide explained . 
+
+- Federal odometer disclosure goes on the title at transfer ( 49 CFR Part 580 ). 
+
+ All states
+
+# How Many Cars Can You Sell in Nebraska Without a Dealer License?
+URL: https://coderalert0.github.io/lotsheet-site/states/nebraska.html
+
+## How Many Cars Can You Sell in Nebraska Without a Dealer License? 
+ We haven't verified Nebraska's number yet. We only publish a number after reading it
+in the state's statute or an official agency page. Until then, check with Nebraska's motor vehicle agency before you sell
+several cars in a year. 
+
+## How Lotsheet helps 
+
+Pick Nebraska in Lotsheet and it counts your retail sales in the rule's window, warns one sale before the limit
+and shows the citation. Wholesale sales to a licensed dealer can be left out of the count. You can set your own number. 
+
+## Federal rules that apply in Nebraska too 
+
+- The FTC Used Car Rule ( 16 CFR Part 455 ) treats anyone who has sold five or more used vehicles in the previous 12 months as a dealer, who must put a Buyers Guide on each used car offered to consumers. See the Buyers Guide explained . 
+
+- Federal odometer disclosure goes on the title at transfer ( 49 CFR Part 580 ). 
+
+ All states
+
+# How Many Cars Can You Sell in Nevada Without a Dealer License? (Sourced)
+URL: https://coderalert0.github.io/lotsheet-site/states/nevada.html
+
+## How Many Cars Can You Sell in Nevada Without a Dealer License? 
+ Short answer: 3 in any 12 months. A person who sells not more than 3 personally owned vehicles in any 12-month period is not a dealer. 
+
+Source: NRS 482.020 , read on December 12, 2026. Laws change and many rules also require the vehicles to be titled in your name or
+bought for personal use, so read the cited rule and check with the state if you're close to the number. 
+
+## How Lotsheet helps 
+
+Pick Nevada in Lotsheet and it counts your retail sales in the rule's window, warns one sale before the limit
+and shows the citation. Wholesale sales to a licensed dealer can be left out of the count. 
+
+## Federal rules that apply in Nevada too 
+
+- The FTC Used Car Rule ( 16 CFR Part 455 ) treats anyone who has sold five or more used vehicles in the previous 12 months as a dealer, who must put a Buyers Guide on each used car offered to consumers. See the Buyers Guide explained . 
+
+- Federal odometer disclosure goes on the title at transfer ( 49 CFR Part 580 ). 
+
+ All states
+
+# How Many Cars Can You Sell in New Hampshire Without a Dealer License?
+URL: https://coderalert0.github.io/lotsheet-site/states/new-hampshire.html
+
+## How Many Cars Can You Sell in New Hampshire Without a Dealer License? 
+ We haven't verified New Hampshire's number yet. We only publish a number after reading it
+in the state's statute or an official agency page. Until then, check with New Hampshire's motor vehicle agency before you sell
+several cars in a year. 
+
+## How Lotsheet helps 
+
+Pick New Hampshire in Lotsheet and it counts your retail sales in the rule's window, warns one sale before the limit
+and shows the citation. Wholesale sales to a licensed dealer can be left out of the count. You can set your own number. 
+
+## Federal rules that apply in New Hampshire too 
+
+- The FTC Used Car Rule ( 16 CFR Part 455 ) treats anyone who has sold five or more used vehicles in the previous 12 months as a dealer, who must put a Buyers Guide on each used car offered to consumers. See the Buyers Guide explained . 
+
+- Federal odometer disclosure goes on the title at transfer ( 49 CFR Part 580 ). 
+
+ All states
+
+# How Many Cars Can You Sell in New Jersey Without a Dealer License? (Sourced)
+URL: https://coderalert0.github.io/lotsheet-site/states/new-jersey.html
+
+## How Many Cars Can You Sell in New Jersey Without a Dealer License? 
+ Short answer: 3 in a calendar year. A used motor vehicle dealer deals in 4 or more used vehicles per year. 
+
+Source: N.J.A.C. 13:21-15.1 , read on December 12, 2026. Laws change and many rules also require the vehicles to be titled in your name or
+bought for personal use, so read the cited rule and check with the state if you're close to the number. 
+
+## How Lotsheet helps 
+
+Pick New Jersey in Lotsheet and it counts your retail sales in the rule's window, warns one sale before the limit
+and shows the citation. Wholesale sales to a licensed dealer can be left out of the count. 
+
+## Federal rules that apply in New Jersey too 
+
+- The FTC Used Car Rule ( 16 CFR Part 455 ) treats anyone who has sold five or more used vehicles in the previous 12 months as a dealer, who must put a Buyers Guide on each used car offered to consumers. See the Buyers Guide explained . 
+
+- Federal odometer disclosure goes on the title at transfer ( 49 CFR Part 580 ). 
+
+ All states
+
+# How Many Cars Can You Sell in New Mexico Without a Dealer License?
+URL: https://coderalert0.github.io/lotsheet-site/states/new-mexico.html
+
+## How Many Cars Can You Sell in New Mexico Without a Dealer License? 
+ We haven't verified New Mexico's number yet. We only publish a number after reading it
+in the state's statute or an official agency page. Until then, check with New Mexico's motor vehicle agency before you sell
+several cars in a year. 
+
+## How Lotsheet helps 
+
+Pick New Mexico in Lotsheet and it counts your retail sales in the rule's window, warns one sale before the limit
+and shows the citation. Wholesale sales to a licensed dealer can be left out of the count. You can set your own number. 
+
+## Federal rules that apply in New Mexico too 
+
+- The FTC Used Car Rule ( 16 CFR Part 455 ) treats anyone who has sold five or more used vehicles in the previous 12 months as a dealer, who must put a Buyers Guide on each used car offered to consumers. See the Buyers Guide explained . 
+
+- Federal odometer disclosure goes on the title at transfer ( 49 CFR Part 580 ). 
+
+ All states
+
+# How Many Cars Can You Sell in New York Without a Dealer License? (Sourced)
+URL: https://coderalert0.github.io/lotsheet-site/states/new-york.html
+
+## How Many Cars Can You Sell in New York Without a Dealer License? 
+ Short answer: 5 in a calendar year. Selling or offering more than 5 vehicles in any calendar year, if bought for resale, makes you a dealer. 
+
+Source: N.Y. Veh. & Traf. Law § 415(1) , read on December 12, 2026. Laws change and many rules also require the vehicles to be titled in your name or
+bought for personal use, so read the cited rule and check with the state if you're close to the number. 
+
+## How Lotsheet helps 
+
+Pick New York in Lotsheet and it counts your retail sales in the rule's window, warns one sale before the limit
+and shows the citation. Wholesale sales to a licensed dealer can be left out of the count. 
+
+## Federal rules that apply in New York too 
+
+- The FTC Used Car Rule ( 16 CFR Part 455 ) treats anyone who has sold five or more used vehicles in the previous 12 months as a dealer, who must put a Buyers Guide on each used car offered to consumers. See the Buyers Guide explained . 
+
+- Federal odometer disclosure goes on the title at transfer ( 49 CFR Part 580 ). 
+
+ All states
+
+# How Many Cars Can You Sell in North Carolina Without a Dealer License? (Sourced)
+URL: https://coderalert0.github.io/lotsheet-site/states/north-carolina.html
+
+## How Many Cars Can You Sell in North Carolina Without a Dealer License? 
+ Short answer: 4 in any 12 months. Selling 5 or more vehicles within any 12 consecutive months makes you a dealer. 
+
+Source: N.C.G.S. § 20-286(11) , read on December 12, 2026. Laws change and many rules also require the vehicles to be titled in your name or
+bought for personal use, so read the cited rule and check with the state if you're close to the number. 
+
+## How Lotsheet helps 
+
+Pick North Carolina in Lotsheet and it counts your retail sales in the rule's window, warns one sale before the limit
+and shows the citation. Wholesale sales to a licensed dealer can be left out of the count. 
+
+## Federal rules that apply in North Carolina too 
+
+- The FTC Used Car Rule ( 16 CFR Part 455 ) treats anyone who has sold five or more used vehicles in the previous 12 months as a dealer, who must put a Buyers Guide on each used car offered to consumers. See the Buyers Guide explained . 
+
+- Federal odometer disclosure goes on the title at transfer ( 49 CFR Part 580 ). 
+
+ All states
+
+# How Many Cars Can You Sell in North Dakota Without a Dealer License?
+URL: https://coderalert0.github.io/lotsheet-site/states/north-dakota.html
+
+## How Many Cars Can You Sell in North Dakota Without a Dealer License? 
+ We haven't verified North Dakota's number yet. We only publish a number after reading it
+in the state's statute or an official agency page. Until then, check with North Dakota's motor vehicle agency before you sell
+several cars in a year. 
+
+## How Lotsheet helps 
+
+Pick North Dakota in Lotsheet and it counts your retail sales in the rule's window, warns one sale before the limit
+and shows the citation. Wholesale sales to a licensed dealer can be left out of the count. You can set your own number. 
+
+## Federal rules that apply in North Dakota too 
+
+- The FTC Used Car Rule ( 16 CFR Part 455 ) treats anyone who has sold five or more used vehicles in the previous 12 months as a dealer, who must put a Buyers Guide on each used car offered to consumers. See the Buyers Guide explained . 
+
+- Federal odometer disclosure goes on the title at transfer ( 49 CFR Part 580 ). 
+
+ All states
+
+# How Many Cars Can You Sell in Ohio Without a Dealer License? (Sourced)
+URL: https://coderalert0.github.io/lotsheet-site/states/ohio.html
+
+## How Many Cars Can You Sell in Ohio Without a Dealer License? 
+ Short answer: 5 in any 12 months. Making more than 5 casual sales in a twelve-month period without a license is prohibited. 
+
+Source: Ohio Rev. Code § 4517.02(A)(6) , read on December 12, 2026. Laws change and many rules also require the vehicles to be titled in your name or
+bought for personal use, so read the cited rule and check with the state if you're close to the number. 
+
+## How Lotsheet helps 
+
+Pick Ohio in Lotsheet and it counts your retail sales in the rule's window, warns one sale before the limit
+and shows the citation. Wholesale sales to a licensed dealer can be left out of the count. 
+
+## Federal rules that apply in Ohio too 
+
+- The FTC Used Car Rule ( 16 CFR Part 455 ) treats anyone who has sold five or more used vehicles in the previous 12 months as a dealer, who must put a Buyers Guide on each used car offered to consumers. See the Buyers Guide explained . 
+
+- Federal odometer disclosure goes on the title at transfer ( 49 CFR Part 580 ). 
+
+ All states
+
+# How Many Cars Can You Sell in Oklahoma Without a Dealer License?
+URL: https://coderalert0.github.io/lotsheet-site/states/oklahoma.html
+
+## How Many Cars Can You Sell in Oklahoma Without a Dealer License? 
+ We haven't verified Oklahoma's number yet. We only publish a number after reading it
+in the state's statute or an official agency page. Until then, check with Oklahoma's motor vehicle agency before you sell
+several cars in a year. 
+
+## How Lotsheet helps 
+
+Pick Oklahoma in Lotsheet and it counts your retail sales in the rule's window, warns one sale before the limit
+and shows the citation. Wholesale sales to a licensed dealer can be left out of the count. You can set your own number. 
+
+## Federal rules that apply in Oklahoma too 
+
+- The FTC Used Car Rule ( 16 CFR Part 455 ) treats anyone who has sold five or more used vehicles in the previous 12 months as a dealer, who must put a Buyers Guide on each used car offered to consumers. See the Buyers Guide explained . 
+
+- Federal odometer disclosure goes on the title at transfer ( 49 CFR Part 580 ). 
+
+ All states
+
+# How Many Cars Can You Sell in Oregon Without a Dealer License? (Sourced)
+URL: https://coderalert0.github.io/lotsheet-site/states/oregon.html
+
+## How Many Cars Can You Sell in Oregon Without a Dealer License? 
+ Short answer: 5 in a calendar year. Selling more than 5 vehicles in one calendar year puts the burden on you to prove they were personal vehicles. 
+
+Source: ORS 822.015(1)(b) , read on December 12, 2026. Laws change and many rules also require the vehicles to be titled in your name or
+bought for personal use, so read the cited rule and check with the state if you're close to the number. 
+
+## How Lotsheet helps 
+
+Pick Oregon in Lotsheet and it counts your retail sales in the rule's window, warns one sale before the limit
+and shows the citation. Wholesale sales to a licensed dealer can be left out of the count. 
+
+## Federal rules that apply in Oregon too 
+
+- The FTC Used Car Rule ( 16 CFR Part 455 ) treats anyone who has sold five or more used vehicles in the previous 12 months as a dealer, who must put a Buyers Guide on each used car offered to consumers. See the Buyers Guide explained . 
+
+- Federal odometer disclosure goes on the title at transfer ( 49 CFR Part 580 ). 
+
+ All states
+
+# How Many Cars Can You Sell in Pennsylvania Without a Dealer License? (Sourced)
+URL: https://coderalert0.github.io/lotsheet-site/states/pennsylvania.html
+
+## How Many Cars Can You Sell in Pennsylvania Without a Dealer License? 
+ Short answer: Pennsylvania sets no fixed number. No number in the law: anyone in the business of buying and selling vehicles needs a license, however few. 
+
+Source: Board of Vehicles Act § 2 (63 P.S. § 818.102) , read on December 12, 2026. 
+
+## How Lotsheet helps 
+
+Pick Pennsylvania in Lotsheet and it counts your retail sales in the rule's window, warns one sale before the limit
+and shows the citation. Wholesale sales to a licensed dealer can be left out of the count. You can set your own number. 
+
+## Federal rules that apply in Pennsylvania too 
+
+- The FTC Used Car Rule ( 16 CFR Part 455 ) treats anyone who has sold five or more used vehicles in the previous 12 months as a dealer, who must put a Buyers Guide on each used car offered to consumers. See the Buyers Guide explained . 
+
+- Federal odometer disclosure goes on the title at transfer ( 49 CFR Part 580 ). 
+
+ All states
+
+# How Many Cars Can You Sell in Rhode Island Without a Dealer License?
+URL: https://coderalert0.github.io/lotsheet-site/states/rhode-island.html
+
+## How Many Cars Can You Sell in Rhode Island Without a Dealer License? 
+ We haven't verified Rhode Island's number yet. We only publish a number after reading it
+in the state's statute or an official agency page. Until then, check with Rhode Island's motor vehicle agency before you sell
+several cars in a year. 
+
+## How Lotsheet helps 
+
+Pick Rhode Island in Lotsheet and it counts your retail sales in the rule's window, warns one sale before the limit
+and shows the citation. Wholesale sales to a licensed dealer can be left out of the count. You can set your own number. 
+
+## Federal rules that apply in Rhode Island too 
+
+- The FTC Used Car Rule ( 16 CFR Part 455 ) treats anyone who has sold five or more used vehicles in the previous 12 months as a dealer, who must put a Buyers Guide on each used car offered to consumers. See the Buyers Guide explained . 
+
+- Federal odometer disclosure goes on the title at transfer ( 49 CFR Part 580 ). 
+
+ All states
+
+# How Many Cars Can You Sell in South Carolina Without a Dealer License? (Sourced)
+URL: https://coderalert0.github.io/lotsheet-site/states/south-carolina.html
+
+## How Many Cars Can You Sell in South Carolina Without a Dealer License? 
+ Short answer: 5 in a calendar year. Selling more than 5 vehicles in any one calendar year makes you a dealer or wholesaler. 
+
+Source: S.C. Code § 56-15-10 , read on December 12, 2026. Laws change and many rules also require the vehicles to be titled in your name or
+bought for personal use, so read the cited rule and check with the state if you're close to the number. 
+
+## How Lotsheet helps 
+
+Pick South Carolina in Lotsheet and it counts your retail sales in the rule's window, warns one sale before the limit
+and shows the citation. Wholesale sales to a licensed dealer can be left out of the count. 
+
+## Federal rules that apply in South Carolina too 
+
+- The FTC Used Car Rule ( 16 CFR Part 455 ) treats anyone who has sold five or more used vehicles in the previous 12 months as a dealer, who must put a Buyers Guide on each used car offered to consumers. See the Buyers Guide explained . 
+
+- Federal odometer disclosure goes on the title at transfer ( 49 CFR Part 580 ). 
+
+ All states
+
+# How Many Cars Can You Sell in South Dakota Without a Dealer License?
+URL: https://coderalert0.github.io/lotsheet-site/states/south-dakota.html
+
+## How Many Cars Can You Sell in South Dakota Without a Dealer License? 
+ We haven't verified South Dakota's number yet. We only publish a number after reading it
+in the state's statute or an official agency page. Until then, check with South Dakota's motor vehicle agency before you sell
+several cars in a year. 
+
+## How Lotsheet helps 
+
+Pick South Dakota in Lotsheet and it counts your retail sales in the rule's window, warns one sale before the limit
+and shows the citation. Wholesale sales to a licensed dealer can be left out of the count. You can set your own number. 
+
+## Federal rules that apply in South Dakota too 
+
+- The FTC Used Car Rule ( 16 CFR Part 455 ) treats anyone who has sold five or more used vehicles in the previous 12 months as a dealer, who must put a Buyers Guide on each used car offered to consumers. See the Buyers Guide explained . 
+
+- Federal odometer disclosure goes on the title at transfer ( 49 CFR Part 580 ). 
+
+ All states
+
+# How Many Cars Can You Sell in Tennessee Without a Dealer License? (Sourced)
+URL: https://coderalert0.github.io/lotsheet-site/states/tennessee.html
+
+## How Many Cars Can You Sell in Tennessee Without a Dealer License? 
+ Short answer: 5 in any 12 months. Selling or offering to sell more than 5 vehicles in one year requires a dealer license. 
+
+Source: Tennessee Motor Vehicle Commission (dealer license page) , read on December 12, 2026. Laws change and many rules also require the vehicles to be titled in your name or
+bought for personal use, so read the cited rule and check with the state if you're close to the number. 
+
+## How Lotsheet helps 
+
+Pick Tennessee in Lotsheet and it counts your retail sales in the rule's window, warns one sale before the limit
+and shows the citation. Wholesale sales to a licensed dealer can be left out of the count. 
+
+## Federal rules that apply in Tennessee too 
+
+- The FTC Used Car Rule ( 16 CFR Part 455 ) treats anyone who has sold five or more used vehicles in the previous 12 months as a dealer, who must put a Buyers Guide on each used car offered to consumers. See the Buyers Guide explained . 
+
+- Federal odometer disclosure goes on the title at transfer ( 49 CFR Part 580 ). 
+
+ All states
+
+# How Many Cars Can You Sell in Texas Without a Dealer License? (Sourced)
+URL: https://coderalert0.github.io/lotsheet-site/states/texas.html
+
+## How Many Cars Can You Sell in Texas Without a Dealer License? 
+ Short answer: 4 in a calendar year. No dealer license (GDN) is needed to sell fewer than 5 vehicles of the same type in a calendar year that are owned and registered in your name. 
+
+Source: Tex. Transp. Code § 503.024(a)(1) , read on December 12, 2026. Laws change and many rules also require the vehicles to be titled in your name or
+bought for personal use, so read the cited rule and check with the state if you're close to the number. 
+
+## How Lotsheet helps 
+
+Pick Texas in Lotsheet and it counts your retail sales in the rule's window, warns one sale before the limit
+and shows the citation. Wholesale sales to a licensed dealer can be left out of the count. 
+
+## Federal rules that apply in Texas too 
+
+- The FTC Used Car Rule ( 16 CFR Part 455 ) treats anyone who has sold five or more used vehicles in the previous 12 months as a dealer, who must put a Buyers Guide on each used car offered to consumers. See the Buyers Guide explained . 
+
+- Federal odometer disclosure goes on the title at transfer ( 49 CFR Part 580 ). 
+
+ All states
+
+# How Many Cars Can You Sell in Utah Without a Dealer License? (Sourced)
+URL: https://coderalert0.github.io/lotsheet-site/states/utah.html
+
+## How Many Cars Can You Sell in Utah Without a Dealer License? 
+ Short answer: 2 in any 12 months. Selling, displaying or offering 3 or more vehicles in any 12-month period makes you a dealer. 
+
+Source: Utah Code § 41-3-102 , read on December 12, 2026. Laws change and many rules also require the vehicles to be titled in your name or
+bought for personal use, so read the cited rule and check with the state if you're close to the number. 
+
+## How Lotsheet helps 
+
+Pick Utah in Lotsheet and it counts your retail sales in the rule's window, warns one sale before the limit
+and shows the citation. Wholesale sales to a licensed dealer can be left out of the count. 
+
+## Federal rules that apply in Utah too 
+
+- The FTC Used Car Rule ( 16 CFR Part 455 ) treats anyone who has sold five or more used vehicles in the previous 12 months as a dealer, who must put a Buyers Guide on each used car offered to consumers. See the Buyers Guide explained . 
+
+- Federal odometer disclosure goes on the title at transfer ( 49 CFR Part 580 ). 
+
+ All states
+
+# How Many Cars Can You Sell in Vermont Without a Dealer License?
+URL: https://coderalert0.github.io/lotsheet-site/states/vermont.html
+
+## How Many Cars Can You Sell in Vermont Without a Dealer License? 
+ We haven't verified Vermont's number yet. We only publish a number after reading it
+in the state's statute or an official agency page. Until then, check with Vermont's motor vehicle agency before you sell
+several cars in a year. 
+
+## How Lotsheet helps 
+
+Pick Vermont in Lotsheet and it counts your retail sales in the rule's window, warns one sale before the limit
+and shows the citation. Wholesale sales to a licensed dealer can be left out of the count. You can set your own number. 
+
+## Federal rules that apply in Vermont too 
+
+- The FTC Used Car Rule ( 16 CFR Part 455 ) treats anyone who has sold five or more used vehicles in the previous 12 months as a dealer, who must put a Buyers Guide on each used car offered to consumers. See the Buyers Guide explained . 
+
+- Federal odometer disclosure goes on the title at transfer ( 49 CFR Part 580 ). 
+
+ All states
+
+# How Many Cars Can You Sell in Virginia Without a Dealer License? (Sourced)
+URL: https://coderalert0.github.io/lotsheet-site/states/virginia.html
+
+## How Many Cars Can You Sell in Virginia Without a Dealer License? 
+ Short answer: 4 in any 12 months. Offering, selling or displaying 5 or more vehicles within any 12 consecutive months presumes you are a dealer. 
+
+Source: Va. Code § 46.2-1500 , read on December 12, 2026. Laws change and many rules also require the vehicles to be titled in your name or
+bought for personal use, so read the cited rule and check with the state if you're close to the number. 
+
+## How Lotsheet helps 
+
+Pick Virginia in Lotsheet and it counts your retail sales in the rule's window, warns one sale before the limit
+and shows the citation. Wholesale sales to a licensed dealer can be left out of the count. 
+
+## Federal rules that apply in Virginia too 
+
+- The FTC Used Car Rule ( 16 CFR Part 455 ) treats anyone who has sold five or more used vehicles in the previous 12 months as a dealer, who must put a Buyers Guide on each used car offered to consumers. See the Buyers Guide explained . 
+
+- Federal odometer disclosure goes on the title at transfer ( 49 CFR Part 580 ). 
+
+ All states
+
+# How Many Cars Can You Sell in Washington Without a Dealer License? (Sourced)
+URL: https://coderalert0.github.io/lotsheet-site/states/washington.html
+
+## How Many Cars Can You Sell in Washington Without a Dealer License? 
+ Short answer: 4 in any 12 months. Selling more than 4 vehicles registered to you in any 12-month period requires a dealer license. 
+
+Source: Washington Dept. of Revenue, citing the Dept. of Licensing , read on December 12, 2026. Laws change and many rules also require the vehicles to be titled in your name or
+bought for personal use, so read the cited rule and check with the state if you're close to the number. 
+
+## How Lotsheet helps 
+
+Pick Washington in Lotsheet and it counts your retail sales in the rule's window, warns one sale before the limit
+and shows the citation. Wholesale sales to a licensed dealer can be left out of the count. 
+
+## Federal rules that apply in Washington too 
+
+- The FTC Used Car Rule ( 16 CFR Part 455 ) treats anyone who has sold five or more used vehicles in the previous 12 months as a dealer, who must put a Buyers Guide on each used car offered to consumers. See the Buyers Guide explained . 
+
+- Federal odometer disclosure goes on the title at transfer ( 49 CFR Part 580 ). 
+
+ All states
+
+# How Many Cars Can You Sell in West Virginia Without a Dealer License? (Sourced)
+URL: https://coderalert0.github.io/lotsheet-site/states/west-virginia.html
+
+## How Many Cars Can You Sell in West Virginia Without a Dealer License? 
+ Short answer: 9 in a fiscal year (July to June). A used dealer is in the business of selling 10 or more used vehicles in any fiscal year. 
+
+Source: W. Va. Code § 17A-6-1 , read on December 12, 2026. Laws change and many rules also require the vehicles to be titled in your name or
+bought for personal use, so read the cited rule and check with the state if you're close to the number. 
+
+## How Lotsheet helps 
+
+Pick West Virginia in Lotsheet and it counts your retail sales in the rule's window, warns one sale before the limit
+and shows the citation. Wholesale sales to a licensed dealer can be left out of the count. 
+
+## Federal rules that apply in West Virginia too 
+
+- The FTC Used Car Rule ( 16 CFR Part 455 ) treats anyone who has sold five or more used vehicles in the previous 12 months as a dealer, who must put a Buyers Guide on each used car offered to consumers. See the Buyers Guide explained . 
+
+- Federal odometer disclosure goes on the title at transfer ( 49 CFR Part 580 ). 
+
+ All states
+
+# How Many Cars Can You Sell in Wisconsin Without a Dealer License? (Sourced)
+URL: https://coderalert0.github.io/lotsheet-site/states/wisconsin.html
+
+## How Many Cars Can You Sell in Wisconsin Without a Dealer License? 
+ Short answer: 5 in any 12 months. Anyone who sells more than 5 vehicles per year must have a dealer license. 
+
+Source: Wisconsin DOT (Wis. Stat. ch. 218) , read on December 12, 2026. Laws change and many rules also require the vehicles to be titled in your name or
+bought for personal use, so read the cited rule and check with the state if you're close to the number. 
+
+## How Lotsheet helps 
+
+Pick Wisconsin in Lotsheet and it counts your retail sales in the rule's window, warns one sale before the limit
+and shows the citation. Wholesale sales to a licensed dealer can be left out of the count. 
+
+## Federal rules that apply in Wisconsin too 
+
+- The FTC Used Car Rule ( 16 CFR Part 455 ) treats anyone who has sold five or more used vehicles in the previous 12 months as a dealer, who must put a Buyers Guide on each used car offered to consumers. See the Buyers Guide explained . 
+
+- Federal odometer disclosure goes on the title at transfer ( 49 CFR Part 580 ). 
+
+ All states
+
+# How Many Cars Can You Sell in Wyoming Without a Dealer License? (Sourced)
+URL: https://coderalert0.github.io/lotsheet-site/states/wyoming.html
+
+## How Many Cars Can You Sell in Wyoming Without a Dealer License? 
+ Short answer: 2 in any 12 months. Buying and selling 3 or more vehicles in any 12 consecutive months makes you a dealer. 
+
+Source: Wyo. Stat. § 31-16-101 , read on December 12, 2026. Laws change and many rules also require the vehicles to be titled in your name or
+bought for personal use, so read the cited rule and check with the state if you're close to the number. 
+
+## How Lotsheet helps 
+
+Pick Wyoming in Lotsheet and it counts your retail sales in the rule's window, warns one sale before the limit
+and shows the citation. Wholesale sales to a licensed dealer can be left out of the count. 
+
+## Federal rules that apply in Wyoming too 
+
+- The FTC Used Car Rule ( 16 CFR Part 455 ) treats anyone who has sold five or more used vehicles in the previous 12 months as a dealer, who must put a Buyers Guide on each used car offered to consumers. See the Buyers Guide explained . 
+
+- Federal odometer disclosure goes on the title at transfer ( 49 CFR Part 580 ). 
+
+ All states
+
+# How Many Cars Can You Sell Without a Dealer License? Every State, Sourced
+URL: https://coderalert0.github.io/lotsheet-site/state-private-sale-limits.html
+
+## How many cars can you sell a year without a dealer license? 
+
+Updated December 12, 2026. Most states treat someone who sells more than a few vehicles in a year as a dealer who needs a
+license; selling without one is often called curbstoning. The table gives each state's number, the window it's counted
+over and the rule in one sentence; each state's page cites the statute or agency page it comes from. 29 of 51
+jurisdictions are verified; the rest are marked and carry no number. 
+
+ Allowed is the most sales that stay under the rule. Many rules also require the cars to be titled in your
+name, or to have been bought for personal use: read the cited rule. This is a summary, not legal advice. 
+
+## Federal rules for everyone 
+
+- FTC Used Car Rule ( 16 CFR Part 455 ): anyone who has sold five or more used vehicles in the previous 12 months is a dealer under the Rule and must display a Buyers Guide on each used vehicle offered to consumers. 
+
+- Odometer disclosure ( 49 CFR Part 580 ): the seller discloses the mileage on the title at transfer; model years 2010 and older are exempt 10 years after January 1 of the model year, 2011 and newer after 20 years (§580.17). 
+
+## By state 
+
+ State Allowed Window Rule 
+
+ Alabama — — Not verified yet 
+ Alaska — — Not verified yet 
+ Arizona 6 any 12 months Selling 7 or more used vehicles in a continuous 12-month period makes you a used motor vehicle dealer. 
+ Arkansas — — Not verified yet 
+ California — — No number in the law: you may sell vehicles you bought and used as personal vehicles. Buying cars to resell needs a dealer license. 
+ Colorado 2 a calendar year Selling 3 or more used vehicles in one calendar year is prima facie evidence of being in the business. 
+ Connecticut — — Not verified yet 
+ Delaware 4 any 12 months Offering, selling or displaying 5 or more vehicles within a 12-month period makes you a dealer. 
+ District of Columbia — — Not verified yet 
+ Florida 2 any 12 months Buying, selling or offering 3 or more vehicles in any 12-month period is prima facie presumed dealing. 
+ Georgia — — No number in the law. The Secretary of State says the 'five cars per year' figure is a standard the Department of Revenue uses to flag possible unlicensed dealers, not a legal allowance. 
+ Hawaii — — Not verified yet 
+ Idaho — — Not verified yet 
+ Illinois 4 a calendar year Selling or dealing in 5 or more used vehicles during the year requires a dealer license. 
+ Indiana 11 any 12 months Selling, offering or advertising at least 12 used vehicles in a 12-month period requires a used dealer license. 
+ Iowa 6 any 12 months Selling more than 6 vehicles at retail during a 12-month period may be presumed to be engaging in the business. 
+ Kansas — — Not verified yet 
+ Kentucky — — Not verified yet 
+ Louisiana — — Not verified yet 
+ Maine — — Not verified yet 
+ Maryland 2 any 12 months Offering to sell 3 or more vehicles during any 12-month period presumes you acquired them for resale (a dealer). 
+ Massachusetts — — Not verified yet 
+ Michigan 4 any 12 months Buying and selling 5 or more vehicles in a 12-month period creates a rebuttable presumption that you are a dealer. 
+ Minnesota 5 any 12 months The dealer license exemption covers the sale of not more than 5 vehicles in a 12-month period. 
+ Mississippi — — Not verified yet 
+ Missouri 5 a calendar year Selling or displaying 6 or more vehicles in a calendar year without a license is unlawful (vehicles registered in the seller's name are excepted). 
+ Montana — — Not verified yet 
+ Nebraska — — Not verified yet 
+ Nevada 3 any 12 months A person who sells not more than 3 personally owned vehicles in any 12-month period is not a dealer. 
+ New Hampshire — — Not verified yet 
+ New Jersey 3 a calendar year A used motor vehicle dealer deals in 4 or more used vehicles per year. 
+ New Mexico — — Not verified yet 
+ New York 5 a calendar year Selling or offering more than 5 vehicles in any calendar year, if bought for resale, makes you a dealer. 
+ North Carolina 4 any 12 months Selling 5 or more vehicles within any 12 consecutive months makes you a dealer. 
+ North Dakota — — Not verified yet 
+ Ohio 5 any 12 months Making more than 5 casual sales in a twelve-month period without a license is prohibited. 
+ Oklahoma — — Not verified yet 
+ Oregon 5 a calendar year Selling more than 5 vehicles in one calendar year puts the burden on you to prove they were personal vehicles. 
+ Pennsylvania — — No number in the law: anyone in the business of buying and selling vehicles needs a license, however few. 
+ Rhode Island — — Not verified yet 
+ South Carolina 5 a calendar year Selling more than 5 vehicles in any one calendar year makes you a dealer or wholesaler. 
+ South Dakota — — Not verified yet 
+ Tennessee 5 any 12 months Selling or offering to sell more than 5 vehicles in one year requires a dealer license. 
+ Texas 4 a calendar year No dealer license (GDN) is needed to sell fewer than 5 vehicles of the same type in a calendar year that are owned and registered in your name. 
+ Utah 2 any 12 months Selling, displaying or offering 3 or more vehicles in any 12-month period makes you a dealer. 
+ Vermont — — Not verified yet 
+ Virginia 4 any 12 months Offering, selling or displaying 5 or more vehicles within any 12 consecutive months presumes you are a dealer. 
+ Washington 4 any 12 months Selling more than 4 vehicles registered to you in any 12-month period requires a dealer license. 
+ West Virginia 9 a fiscal year (July to June) A used dealer is in the business of selling 10 or more used vehicles in any fiscal year. 
+ Wisconsin 5 any 12 months Anyone who sells more than 5 vehicles per year must have a dealer license. 
+ Wyoming 2 any 12 months Buying and selling 3 or more vehicles in any 12 consecutive months makes you a dealer. 
+
+Lotsheet counts your sales against your state's rule and warns one sale before the limit.
+
+# Car Flip Profit Calculator: Cost Basis, Holding Cost, Break-Even, ROI
+URL: https://coderalert0.github.io/lotsheet-site/car-flip-profit-calculator.html
+
+## Car flip profit calculator 
+
+Work out the real profit on a flipped car: what you paid, every fee and repair, the days it sat, and what you sold it for. 
+
+ Purchase price ($) 
+ Fees: auction, title, transport, registration ($) 
+ Reconditioning: parts, labor, detailing, tires ($) 
+ Days on the lot 
+ Holding cost per day ($) 
+ Sale price ($) 
+ Costs of selling: listing fees, commission ($) 
+
+With the example numbers: cost basis $6,350, holding cost $210, profit $1,190, return on cost 19%, break-even $6,560. 
+
+## How the calculation works 
+
+- Add up the cost basis. Purchase price + auction, title, transport and registration fees + every reconditioning expense. 
+- Add the holding cost. Days on the lot times what a day costs you (insurance, lot space, the money tied up). Optional. 
+- Subtract from the net sale. Sale price minus the costs of selling (listing fees, commissions). 
+- Read the result. Profit = net sale − cost basis − holding cost. Return on cost = profit ÷ cost basis. Break-even = cost basis + holding cost. 
+
+## Worked example 
+
+ Purchase price $5,000 
+ Fees $450 
+ Reconditioning $900 
+
+ Cost basis $6,350 
+ Holding cost (21 days × $10) $210 
+
+ Sale price − costs of selling $7,800 − $50 = $7,750 
+
+ Profit $7,750 − $6,350 − $210 = $1,190 
+ Return on cost $1,190 ÷ $6,350 ≈ 19% 
+
+ Break-even price $6,350 + $210 = $6,560 
+
+Lotsheet does this for every car as you add costs, shows the break-even while the car is listed, and totals profit by month and year.
+Holding cost is an estimate and isn't part of the tax-year summary.
+
+# How to Track Reconditioning Costs on a Flipped Car (Step by Step)
+URL: https://coderalert0.github.io/lotsheet-site/how-to-track-reconditioning-costs.html
+
+## How to track reconditioning costs on a flipped car 
+
+Reconditioning is where a flip's profit leaks away: a $40 part here, a detail there, a tow nobody wrote down. The fix
+is to attach every cost to the car it belongs to, when you pay it. 
+
+- Record the purchase the day you buy. Price, date, where you bought it, and the fees: buyer or auction fee, title, transport, registration, any tax you paid. 
+- Log every expense against the car. Parts, labor, detailing, body work, tires, transport. Note the vendor so you can see where the money goes. 
+- Keep the receipt with the expense. Photograph it when you pay. A receipt attached to the car is what a tax preparer or a partner asks for. 
+- Watch the break-even while it's listed. Cost so far plus what each day costs you; price above it. 
+- Close the car out when it sells. Sale price, costs of selling, buyer. The profit is then final and counts toward your month and year. 
+
+## What to count in a car's cost 
+
+- Cost basis = purchase price + fees + every reconditioning expense. That's what the car cost you. 
+
+- Holding cost (optional): insurance, lot space and the money tied up, per day. It's an estimate, so keep it separate from recorded costs. 
+
+- Capital tied up = the cost basis of every car you haven't sold yet. 
+
+## Spreadsheet or app? 
+
+A spreadsheet works until you have several cars in recon at once, receipts in a glovebox and a partner asking for the
+numbers. Lotsheet keeps each expense on its car with the receipt photo (read on the device to fill in the amount and
+date), remembers your vendors, and imports an existing spreadsheet (Pro). Try the profit calculator .
+
+# Bill of Sale and FTC Buyers Guide for Used Car Sales, Explained
+URL: https://coderalert0.github.io/lotsheet-site/bill-of-sale-and-ftc-buyers-guide.html
+
+## Bill of sale and the FTC Buyers Guide, explained 
+
+Two documents travel with most used-car sales by small sellers. This guide says what each is for and what the
+federal rules require. Checked December 12, 2026 against the eCFR; your state may require more. 
+
+## The FTC Buyers Guide 
+
+- Who needs it: the FTC Used Car Rule ( 16 CFR Part 455 ) defines a dealer as anyone who sells or offers a used vehicle after selling or offering five or more used vehicles in the previous twelve months (§455.1(d)(3)). 
+
+- What it requires: before offering a used vehicle to a consumer, the dealer displays a Buyers Guide on it, readable on both sides (§455.2(a)). 
+
+- Wording: it must match the Rule exactly, printed in black ink on white stock at least 11 by 7¼ inches (§455.2(a)(2)). 
+
+- As is, or implied warranties only: mark "As Is - No Dealer Warranty", or, where state law limits as-is sales, use the "Implied Warranties Only" version (§455.2(b)(1)). 
+
+- A dealer warranty: if you offer one, state whether it's Full or Limited, the percentage of labor and parts you pay, the systems covered and the duration (§455.2(b)(2)). 
+
+- The back: lists major defects that may occur, your name and address, and who to contact for complaints after the sale. 
+
+The FTC's own plain-language guide: Dealer's Guide to the Used Car Rule . 
+
+## The bill of sale 
+
+A bill of sale records who sold what to whom, for how much and when. A useful one has: 
+
+- the seller and the buyer (names and addresses); 
+
+- the vehicle (year, make, model, body, color, VIN); 
+
+- the odometer reading; 
+
+- the price and any other lines (fees, trade-in, deposit), the total and how it was paid; 
+
+- an as-is clause if the car is sold as is; 
+
+- both signatures and the date. 
+
+Many states publish their own form; use it where one is required. 
+
+## Odometer disclosure goes on the title 
+
+Federal law puts the mileage disclosure on the title itself at transfer, with the seller's certification that the
+reading is the actual mileage, exceeds the odometer's mechanical limits, or is not the actual mileage
+( 49 CFR 580.5 ). Model years 2010 and older are exempt 10 years after January 1 of the
+model year; 2011 and newer after 20 years (§580.17). 
+
+## In Lotsheet 
+
+Lotsheet makes both documents from the car's record:
+
+- Bill of sale: buyer and seller sign with a finger, with any number of price lines and the odometer certification; 
+
+- Buyers Guide: As Is, Implied Warranties Only or a dealer warranty, in the Rule's wording, front and back. 
+
+Lotsheet also tells you when your 12-month sales reach five.
+
+# How the VIN Check Digit Works (49 CFR 565), With an Example
+URL: https://coderalert0.github.io/lotsheet-site/vin-check-digit.html
+
+## How the VIN check digit works 
+
+The ninth character of a 17-character VIN is a check digit. It lets an app (or you) catch a mistyped or misread VIN
+before it goes on a bill of sale. The rule is in 49 CFR Part 565 , §565.15. 
+
+- Turn letters into numbers: A=1 B=2 C=3 D=4 E=5 F=6 G=7 H=8, J=1 K=2 L=3 M=4 N=5 P=7 R=9, S=2 T=3 U=4 V=5 W=6 X=7 Y=8 Z=9. Digits keep their value. I, O and Q are never used. 
+
+- Multiply each position by its weight: 8, 7, 6, 5, 4, 3, 2, 10, 0, 9, 8, 7, 6, 5, 4, 3, 2 (the check digit's own position weighs 0). 
+
+- Add the products and divide by 11. The remainder is the check digit; a remainder of 10 is written X. 
+
+## Example: 1HGCM82633A004352 
+
+Values 1,8,7,3,4,8,2,6,(3),3,1,0,0,4,3,5,2 times the weights give 8+56+42+15+16+24+4+60+0+27+8+0+0+20+12+15+4 = 311.
+311 ÷ 11 = 28 remainder 3, and the ninth character is 3: the VIN checks out. NHTSA's decoder agrees ("Check Digit (9th position) is correct"). 
+
+## The model year is in position 10 
+
+Letters A to Y (skipping I, O, Q, U, Z) and digits 1 to 9 code the year. For cars and light trucks, a letter in
+position 7 means the 2010–2039 cycle and a digit means 1980–2009 (§565.15, note to Table VI): "3" with a digit in
+position 7 is 2003; "D" with a letter is 2013. 
+
+## Many imports don't use it 
+
+The check digit is required for vehicles built for the North American market. If it doesn't match on an imported car,
+look again at the VIN rather than assuming it's wrong. Lotsheet checks the digit as you type or scan, decodes the year
+and maker offline, and asks NHTSA's free vPIC decoder for the rest when you're online.
+
+# Car Flipping Apps Compared: Lotsheet, Car Dealer Tracker, Deelary, LotMargin, Flipodo
+URL: https://coderalert0.github.io/lotsheet-site/car-flipping-apps-compared.html
+
+## Car flipping and small-dealer apps compared 
+
+What each app's App Store page lists, checked December 12, 2026 (US). Prices change; check the App Store before you buy.
+We only state what the listings and our review research show. 
+
+ App Price (as listed) What the listing says US ratings 
+
+ Lotsheet Free for 3 cars in stock; Pro $12.99/month or $99.99/year, 1-week trial 
+ No account; VIN check digit and offline decode; costs and receipts; profit per car; bill of sale with two signatures; FTC Buyers Guide; state sales limit with citations; iPhone and iPad. coming soon 
+
+ Car Dealer Tracker: Profit Pro $24.49/month or $189/year; Dealership $49/month or $490/year; weekly $3.99 Free for up to 2 vehicles. Inventory, recon costs, sales, buyer follow-ups; a voice assistant that "requires an account and AI credits". 11 ratings 
+ Deelary: Car Dealer Manager $8.99/month or $49.99/year Bill of sale, FTC Buyers Guide and odometer statement in English or Spanish; receipts read on the device; Marketplace listing text. 4 ratings 
+ Car Dealer Profit, LotMargin $79.99/year Two active vehicles free; records stay on the device with no account; partner splits; PDF and CSV reports. no ratings yet 
+ Flipodo: Car Profit Tracker $29.99 once (lifetime) 3 vehicles free; receipt scanning on the device; CSV import; no account. no ratings yet 
+
+## Dealer-management suites and their phone apps 
+
+Licensed lots often use a dealer-management system (DealerCenter, Frazer, AutoManager and others) with a companion
+phone app. Frazer charges $129 a month for desktop and $199 hosted. In the 672 one-to-three-star App Store reviews of 36
+dealer, inventory, VIN and bill-of-sale apps we read in December 2026, the most common complaints were: 
+
+- crashes (100 reviews); 
+
+- forced log-outs and daily re-logins (50); 
+
+- photo uploads that take hours or fail (50); 
+
+- VIN scanners that freeze (35); 
+
+- records that disappear (25). 
+
+Lotsheet was built to avoid each one: no login, everything saved on the device first, photos stored instantly, and VIN decoding without a signal. 
+
+## Which one fits 
+
+- A licensed lot that needs credit applications, a website and lead management: a dealer-management suite. 
+
+- A team of several people sharing one account: Car Dealer Tracker's listing offers a Dealership tier. 
+
+- Bilingual paperwork: Deelary lists English and Spanish documents. 
+
+- A flipper or a one- to three-person lot that wants the numbers, the paperwork and the state limit on a phone, with no account: that's what Lotsheet is for.
+
+# Guides for Car Flippers and Small Used-Car Dealers
+URL: https://coderalert0.github.io/lotsheet-site/guides.html
+
+## Guides for car flippers and small dealers 
+- How many cars can you sell without a dealer license? Every state, sourced 
+- Car flip profit calculator 
+- How to track reconditioning costs 
+- Bill of sale and the FTC Buyers Guide, explained 
+- How the VIN check digit works 
+- Car flipping and small-dealer apps compared
