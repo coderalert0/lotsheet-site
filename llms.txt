@@ -1,0 +1,8 @@
+# Car Flipper: Lotsheet
+
+> Lotsheet is the back office for car flippers and small used-car lots on iPhone and iPad: VIN scan, every cost and receipt, profit per car, title tracking, bill of sale, FTC Buyers Guide and your state's sales limit.
+
+- [State private-sale limits](https://coderalert0.github.io/lotsheet-site/state-private-sale-limits.html)
+- [Support](https://coderalert0.github.io/lotsheet-site/support.html)
+- [Privacy](https://coderalert0.github.io/lotsheet-site/privacy.html)
+- [Terms](https://coderalert0.github.io/lotsheet-site/terms.html)

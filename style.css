@@ -1,0 +1,24 @@
+:root { --accent: #0A5C7A; --text: #1d1d1f; --muted: #5f6368; --bg: #ffffff; --card: #f4f7f8; }
+@media (prefers-color-scheme: dark) { :root { --accent: #4AB0C7; --text: #f5f5f7; --muted: #a1a1a6; --bg: #111214; --card: #1c1e21; } }
+* { box-sizing: border-box; }
+body { margin: 0; font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; color: var(--text); background: var(--bg); }
+header, main, footer { max-width: 920px; margin: 0 auto; padding: 16px 20px; }
+header { display: flex; justify-content: space-between; align-items: center; }
+.brand { display: flex; gap: 10px; align-items: center; font-weight: 700; color: var(--text); text-decoration: none; font-size: 20px; }
+.brand img { border-radius: 8px; }
+nav a { margin-left: 18px; }
+a { color: var(--accent); }
+.hero { text-align: center; padding: 30px 0 10px; }
+.hero img { border-radius: 26px; }
+.lead { font-size: 20px; color: var(--muted); max-width: 680px; margin: 0 auto; }
+h1 { font-size: 34px; line-height: 1.2; }
+section { margin: 28px 0; }
+li { margin: 8px 0; }
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 15px; }
+th, td { text-align: left; vertical-align: top; padding: 8px; border-bottom: 1px solid var(--card); }
+th { background: var(--card); }
+footer { color: var(--muted); font-size: 15px; border-top: 1px solid var(--card); margin-top: 40px; }
+.fine { font-size: 13px; }
+.button, .soon { display: inline-block; padding: 10px 18px; border-radius: 10px; background: var(--accent); color: #fff; text-decoration: none; font-weight: 600; }
+.soon { background: var(--card); color: var(--text); }

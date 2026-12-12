@@ -1,0 +1,512 @@
+[
+ {
+  "code": "AL",
+  "name": "Alabama",
+  "allowed": null,
+  "window": null,
+  "rule": null,
+  "citation": null,
+  "url": null,
+  "verified": null
+ },
+ {
+  "code": "AK",
+  "name": "Alaska",
+  "allowed": null,
+  "window": null,
+  "rule": null,
+  "citation": null,
+  "url": null,
+  "verified": null
+ },
+ {
+  "code": "AZ",
+  "name": "Arizona",
+  "allowed": 6,
+  "window": "rolling12",
+  "rule": "Selling 7 or more used vehicles in a continuous 12-month period makes you a used motor vehicle dealer.",
+  "citation": "A.R.S. \u00a7 28-4301",
+  "url": "https://www.azleg.gov/ars/28/04301.htm",
+  "verified": "2026-12-12"
+ },
+ {
+  "code": "AR",
+  "name": "Arkansas",
+  "allowed": null,
+  "window": null,
+  "rule": null,
+  "citation": null,
+  "url": null,
+  "verified": null
+ },
+ {
+  "code": "CA",
+  "name": "California",
+  "allowed": null,
+  "window": null,
+  "rule": "No number in the law: you may sell vehicles you bought and used as personal vehicles. Buying cars to resell needs a dealer license.",
+  "citation": "Cal. Veh. Code \u00a7\u00a7 285, 286; California DMV registration manual",
+  "url": "https://www.dmv.ca.gov/portal/?p=13654",
+  "verified": "2026-12-12"
+ },
+ {
+  "code": "CO",
+  "name": "Colorado",
+  "allowed": 2,
+  "window": "calendar",
+  "rule": "Selling 3 or more used vehicles in one calendar year is prima facie evidence of being in the business.",
+  "citation": "C.R.S. \u00a7 44-20-102",
+  "url": "https://leg.colorado.gov/sites/default/files/images/olls/crs2023-title-44.pdf",
+  "verified": "2026-12-12"
+ },
+ {
+  "code": "CT",
+  "name": "Connecticut",
+  "allowed": null,
+  "window": null,
+  "rule": null,
+  "citation": null,
+  "url": null,
+  "verified": null
+ },
+ {
+  "code": "DE",
+  "name": "Delaware",
+  "allowed": 4,
+  "window": "rolling12",
+  "rule": "Offering, selling or displaying 5 or more vehicles within a 12-month period makes you a dealer.",
+  "citation": "21 Del. C. \u00a7 6301",
+  "url": "https://delcode.delaware.gov/title21/c063/index.html",
+  "verified": "2026-12-12"
+ },
+ {
+  "code": "DC",
+  "name": "District of Columbia",
+  "allowed": null,
+  "window": null,
+  "rule": null,
+  "citation": null,
+  "url": null,
+  "verified": null
+ },
+ {
+  "code": "FL",
+  "name": "Florida",
+  "allowed": 2,
+  "window": "rolling12",
+  "rule": "Buying, selling or offering 3 or more vehicles in any 12-month period is prima facie presumed dealing.",
+  "citation": "Fla. Stat. \u00a7 320.27(1)(c)",
+  "url": "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0320/Sections/0320.27.html",
+  "verified": "2026-12-12"
+ },
+ {
+  "code": "GA",
+  "name": "Georgia",
+  "allowed": null,
+  "window": null,
+  "rule": "No number in the law. The Secretary of State says the 'five cars per year' figure is a standard the Department of Revenue uses to flag possible unlicensed dealers, not a legal allowance.",
+  "citation": "Georgia Secretary of State, used motor vehicle dealer FAQ",
+  "url": "https://sos.ga.gov/page/used-motor-vehicle-dealers-faq",
+  "verified": "2026-12-12"
+ },
+ {
+  "code": "HI",
+  "name": "Hawaii",
+  "allowed": null,
+  "window": null,
+  "rule": null,
+  "citation": null,
+  "url": null,
+  "verified": null
+ },
+ {
+  "code": "ID",
+  "name": "Idaho",
+  "allowed": null,
+  "window": null,
+  "rule": null,
+  "citation": null,
+  "url": null,
+  "verified": null
+ },
+ {
+  "code": "IL",
+  "name": "Illinois",
+  "allowed": 4,
+  "window": "calendar",
+  "rule": "Selling or dealing in 5 or more used vehicles during the year requires a dealer license.",
+  "citation": "625 ILCS 5/5-102(a)",
+  "url": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=062500050K5-102",
+  "verified": "2026-12-12"
+ },
+ {
+  "code": "IN",
+  "name": "Indiana",
+  "allowed": 11,
+  "window": "rolling12",
+  "rule": "Selling, offering or advertising at least 12 used vehicles in a 12-month period requires a used dealer license.",
+  "citation": "Indiana Secretary of State, Auto Dealer Services (IC 9-32)",
+  "url": "https://www.in.gov/sos/dealer/license-applications/dealer-new-or-used/",
+  "verified": "2026-12-12"
+ },
+ {
+  "code": "IA",
+  "name": "Iowa",
+  "allowed": 6,
+  "window": "rolling12",
+  "rule": "Selling more than 6 vehicles at retail during a 12-month period may be presumed to be engaging in the business.",
+  "citation": "Iowa Code \u00a7 322.2",
+  "url": "https://www.legis.iowa.gov/docs/code/322.2.pdf",
+  "verified": "2026-12-12"
+ },
+ {
+  "code": "KS",
+  "name": "Kansas",
+  "allowed": null,
+  "window": null,
+  "rule": null,
+  "citation": null,
+  "url": null,
+  "verified": null
+ },
+ {
+  "code": "KY",
+  "name": "Kentucky",
+  "allowed": null,
+  "window": null,
+  "rule": null,
+  "citation": null,
+  "url": null,
+  "verified": null
+ },
+ {
+  "code": "LA",
+  "name": "Louisiana",
+  "allowed": null,
+  "window": null,
+  "rule": null,
+  "citation": null,
+  "url": null,
+  "verified": null
+ },
+ {
+  "code": "ME",
+  "name": "Maine",
+  "allowed": null,
+  "window": null,
+  "rule": null,
+  "citation": null,
+  "url": null,
+  "verified": null
+ },
+ {
+  "code": "MD",
+  "name": "Maryland",
+  "allowed": 2,
+  "window": "rolling12",
+  "rule": "Offering to sell 3 or more vehicles during any 12-month period presumes you acquired them for resale (a dealer).",
+  "citation": "Md. Code, Transp. \u00a7 15-101",
+  "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtr&section=15-101&enactments=false",
+  "verified": "2026-12-12"
+ },
+ {
+  "code": "MA",
+  "name": "Massachusetts",
+  "allowed": null,
+  "window": null,
+  "rule": null,
+  "citation": null,
+  "url": null,
+  "verified": null
+ },
+ {
+  "code": "MI",
+  "name": "Michigan",
+  "allowed": 4,
+  "window": "rolling12",
+  "rule": "Buying and selling 5 or more vehicles in a 12-month period creates a rebuttable presumption that you are a dealer.",
+  "citation": "MCL 257.11(2)",
+  "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-257-11",
+  "verified": "2026-12-12"
+ },
+ {
+  "code": "MN",
+  "name": "Minnesota",
+  "allowed": 5,
+  "window": "rolling12",
+  "rule": "The dealer license exemption covers the sale of not more than 5 vehicles in a 12-month period.",
+  "citation": "Minn. Stat. \u00a7 168.27, subd. 8",
+  "url": "https://www.revisor.mn.gov/statutes/cite/168.27",
+  "verified": "2026-12-12"
+ },
+ {
+  "code": "MS",
+  "name": "Mississippi",
+  "allowed": null,
+  "window": null,
+  "rule": null,
+  "citation": null,
+  "url": null,
+  "verified": null
+ },
+ {
+  "code": "MO",
+  "name": "Missouri",
+  "allowed": 5,
+  "window": "calendar",
+  "rule": "Selling or displaying 6 or more vehicles in a calendar year without a license is unlawful (vehicles registered in the seller's name are excepted).",
+  "citation": "RSMo \u00a7 301.570",
+  "url": "https://revisor.mo.gov/main/OneSection.aspx?section=301.570",
+  "verified": "2026-12-12"
+ },
+ {
+  "code": "MT",
+  "name": "Montana",
+  "allowed": null,
+  "window": null,
+  "rule": null,
+  "citation": null,
+  "url": null,
+  "verified": null
+ },
+ {
+  "code": "NE",
+  "name": "Nebraska",
+  "allowed": null,
+  "window": null,
+  "rule": null,
+  "citation": null,
+  "url": null,
+  "verified": null
+ },
+ {
+  "code": "NV",
+  "name": "Nevada",
+  "allowed": 3,
+  "window": "rolling12",
+  "rule": "A person who sells not more than 3 personally owned vehicles in any 12-month period is not a dealer.",
+  "citation": "NRS 482.020",
+  "url": "https://www.leg.state.nv.us/NRS/NRS-482.html",
+  "verified": "2026-12-12"
+ },
+ {
+  "code": "NH",
+  "name": "New Hampshire",
+  "allowed": null,
+  "window": null,
+  "rule": null,
+  "citation": null,
+  "url": null,
+  "verified": null
+ },
+ {
+  "code": "NJ",
+  "name": "New Jersey",
+  "allowed": 3,
+  "window": "calendar",
+  "rule": "A used motor vehicle dealer deals in 4 or more used vehicles per year.",
+  "citation": "N.J.A.C. 13:21-15.1",
+  "url": "https://www.nj.gov/mvc/pdf/business/nj_motor_vehicle_dealer_regulations.pdf",
+  "verified": "2026-12-12"
+ },
+ {
+  "code": "NM",
+  "name": "New Mexico",
+  "allowed": null,
+  "window": null,
+  "rule": null,
+  "citation": null,
+  "url": null,
+  "verified": null
+ },
+ {
+  "code": "NY",
+  "name": "New York",
+  "allowed": 5,
+  "window": "calendar",
+  "rule": "Selling or offering more than 5 vehicles in any calendar year, if bought for resale, makes you a dealer.",
+  "citation": "N.Y. Veh. & Traf. Law \u00a7 415(1)",
+  "url": "https://www.nysenate.gov/legislation/laws/VAT/415",
+  "verified": "2026-12-12"
+ },
+ {
+  "code": "NC",
+  "name": "North Carolina",
+  "allowed": 4,
+  "window": "rolling12",
+  "rule": "Selling 5 or more vehicles within any 12 consecutive months makes you a dealer.",
+  "citation": "N.C.G.S. \u00a7 20-286(11)",
+  "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_20/GS_20-286.html",
+  "verified": "2026-12-12"
+ },
+ {
+  "code": "ND",
+  "name": "North Dakota",
+  "allowed": null,
+  "window": null,
+  "rule": null,
+  "citation": null,
+  "url": null,
+  "verified": null
+ },
+ {
+  "code": "OH",
+  "name": "Ohio",
+  "allowed": 5,
+  "window": "rolling12",
+  "rule": "Making more than 5 casual sales in a twelve-month period without a license is prohibited.",
+  "citation": "Ohio Rev. Code \u00a7 4517.02(A)(6)",
+  "url": "https://codes.ohio.gov/ohio-revised-code/section-4517.02",
+  "verified": "2026-12-12"
+ },
+ {
+  "code": "OK",
+  "name": "Oklahoma",
+  "allowed": null,
+  "window": null,
+  "rule": null,
+  "citation": null,
+  "url": null,
+  "verified": null
+ },
+ {
+  "code": "OR",
+  "name": "Oregon",
+  "allowed": 5,
+  "window": "calendar",
+  "rule": "Selling more than 5 vehicles in one calendar year puts the burden on you to prove they were personal vehicles.",
+  "citation": "ORS 822.015(1)(b)",
+  "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors822.html",
+  "verified": "2026-12-12"
+ },
+ {
+  "code": "PA",
+  "name": "Pennsylvania",
+  "allowed": null,
+  "window": null,
+  "rule": "No number in the law: anyone in the business of buying and selling vehicles needs a license, however few.",
+  "citation": "Board of Vehicles Act \u00a7 2 (63 P.S. \u00a7 818.102)",
+  "url": "https://www.legis.state.pa.us/WU01/LI/LI/US/HTM/1983/0/0084..HTM",
+  "verified": "2026-12-12"
+ },
+ {
+  "code": "RI",
+  "name": "Rhode Island",
+  "allowed": null,
+  "window": null,
+  "rule": null,
+  "citation": null,
+  "url": null,
+  "verified": null
+ },
+ {
+  "code": "SC",
+  "name": "South Carolina",
+  "allowed": 5,
+  "window": "calendar",
+  "rule": "Selling more than 5 vehicles in any one calendar year makes you a dealer or wholesaler.",
+  "citation": "S.C. Code \u00a7 56-15-10",
+  "url": "https://www.scstatehouse.gov/code/t56c015.php",
+  "verified": "2026-12-12"
+ },
+ {
+  "code": "SD",
+  "name": "South Dakota",
+  "allowed": null,
+  "window": null,
+  "rule": null,
+  "citation": null,
+  "url": null,
+  "verified": null
+ },
+ {
+  "code": "TN",
+  "name": "Tennessee",
+  "allowed": 5,
+  "window": "rolling12",
+  "rule": "Selling or offering to sell more than 5 vehicles in one year requires a dealer license.",
+  "citation": "Tennessee Motor Vehicle Commission (dealer license page)",
+  "url": "https://www.tn.gov/commerce/regboards/mvc/license/get/dealer.html",
+  "verified": "2026-12-12"
+ },
+ {
+  "code": "TX",
+  "name": "Texas",
+  "allowed": 4,
+  "window": "calendar",
+  "rule": "No dealer license (GDN) is needed to sell fewer than 5 vehicles of the same type in a calendar year that are owned and registered in your name.",
+  "citation": "Tex. Transp. Code \u00a7 503.024(a)(1)",
+  "url": "https://statutes.capitol.texas.gov/Docs/TN/htm/TN.503.htm",
+  "verified": "2026-12-12"
+ },
+ {
+  "code": "UT",
+  "name": "Utah",
+  "allowed": 2,
+  "window": "rolling12",
+  "rule": "Selling, displaying or offering 3 or more vehicles in any 12-month period makes you a dealer.",
+  "citation": "Utah Code \u00a7 41-3-102",
+  "url": "https://le.utah.gov/xcode/Title41/Chapter3/41-3-S102.html",
+  "verified": "2026-12-12"
+ },
+ {
+  "code": "VT",
+  "name": "Vermont",
+  "allowed": null,
+  "window": null,
+  "rule": null,
+  "citation": null,
+  "url": null,
+  "verified": null
+ },
+ {
+  "code": "VA",
+  "name": "Virginia",
+  "allowed": 4,
+  "window": "rolling12",
+  "rule": "Offering, selling or displaying 5 or more vehicles within any 12 consecutive months presumes you are a dealer.",
+  "citation": "Va. Code \u00a7 46.2-1500",
+  "url": "https://law.lis.virginia.gov/vacode/title46.2/chapter15/section46.2-1500/",
+  "verified": "2026-12-12"
+ },
+ {
+  "code": "WA",
+  "name": "Washington",
+  "allowed": 4,
+  "window": "rolling12",
+  "rule": "Selling more than 4 vehicles registered to you in any 12-month period requires a dealer license.",
+  "citation": "Washington Dept. of Revenue, citing the Dept. of Licensing",
+  "url": "https://dor.wa.gov/forms-publications/publications-subject/tax-topics/buying-and-selling-vehicles-without-auto-dealers-license",
+  "verified": "2026-12-12"
+ },
+ {
+  "code": "WV",
+  "name": "West Virginia",
+  "allowed": 9,
+  "window": "fiscalJuly",
+  "rule": "A used dealer is in the business of selling 10 or more used vehicles in any fiscal year.",
+  "citation": "W. Va. Code \u00a7 17A-6-1",
+  "url": "https://code.wvlegislature.gov/17A-6-1/",
+  "verified": "2026-12-12"
+ },
+ {
+  "code": "WI",
+  "name": "Wisconsin",
+  "allowed": 5,
+  "window": "rolling12",
+  "rule": "Anyone who sells more than 5 vehicles per year must have a dealer license.",
+  "citation": "Wisconsin DOT (Wis. Stat. ch. 218)",
+  "url": "https://wisconsindot.gov/Pages/dmv/cons-protect/buy-sell-veh/unlicensedcardealers.aspx",
+  "verified": "2026-12-12"
+ },
+ {
+  "code": "WY",
+  "name": "Wyoming",
+  "allowed": 2,
+  "window": "rolling12",
+  "rule": "Buying and selling 3 or more vehicles in any 12 consecutive months makes you a dealer.",
+  "citation": "Wyo. Stat. \u00a7 31-16-101",
+  "url": "https://wyoleg.gov/statutes/compress/title31.pdf",
+  "verified": "2026-12-12"
+ }
+]
