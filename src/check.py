@@ -56,7 +56,7 @@ def types(obj):
     return []
 
 
-html_files = sorted(p for p in ROOT.rglob("*.html") if "src" not in p.parts)
+html_files = sorted(p for p in ROOT.rglob("*.html") if "src" not in p.parts and not p.name.startswith("google"))
 seen_titles, seen_desc, indexable, parsed = {}, {}, [], {}
 for f in html_files:
     rel = f.relative_to(ROOT).as_posix()

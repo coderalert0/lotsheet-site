@@ -533,6 +533,8 @@ def write_all():
             "CCBot", "DuckAssistBot"]
     (ROOT / "robots.txt").write_text("".join(f"User-agent: {b}\nAllow: /\n\n" for b in bots) + f"Sitemap: {BASE}sitemap.xml\n")
     (ROOT / f"{INDEXNOW_KEY}.txt").write_text(INDEXNOW_KEY + "\n")
+    # Google Search Console ownership file (coderalert0 account); must stay published.
+    (ROOT / "googlebcd67451a2e45ce3.html").write_text("google-site-verification: googlebcd67451a2e45ce3.html")
     guides = [(t, u) for t, u, _ in llms_full if "/states/" not in u]
     (ROOT / "llms.txt").write_text(f"# {STORE_NAME}\n\n> {SUMMARY}\n\n## Pages\n\n" + "".join(f"- [{t}]({u})\n" for t, u in guides)
         + f"\n## State pages\n\n- [Every state's dealer-license sales limit]({BASE}state-private-sale-limits.html) (one page per state under {BASE}states/)\n"
