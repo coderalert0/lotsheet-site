@@ -165,7 +165,7 @@ def home():
     feats = "".join(f"<li><b>{e(t)}.</b> {e(d)}</li>" for t, d in FEATURES)
     faqs = "".join(f"<h3>{e(q)}</h3><p>{e(a)}</p>" for q, a in FAQS[:5])
     body = f"""
-<section class="hero"><img src="icon.png" alt="Lotsheet app icon: a windshield with a yellow grease-pencil dollar sign" width="120" height="120">
+<section class="hero"><img src="icon.png" alt="Lotsheet app icon: a car inside green flip arrows with a dollar sign" width="120" height="120">
 <h1>Know what every car really made</h1>
 <p class="lead">{e(SUMMARY)}</p></section>
 <section><h2>Built from what dealers complain about</h2>
